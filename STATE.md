@@ -4,7 +4,7 @@
 working session, in the same commit as the work it describes when
 practical.*
 
-## Current state (2026-11-24)
+## Current state (2026-12-16)
 
 - Repository created by Paul on 2026-10-30 and seeded the same day with the
   v3 structure he approved: frame (AGENTS.md, README.md, index.json,
@@ -14,11 +14,12 @@ practical.*
   2026-11-03 — a second person onboarded, written the week it
   happened. Articles 002–006 remain planned (titles in index.json).
 - **Series 2–4:** named and described in index.json and the README.
-  Series 2 has four articles: Article 008 (From Records to
+  Series 2 has five articles: Article 008 (From Records to
   Workboards), published 2026-11-17, Article 009 (The Overview That
   Maintains Itself), published 2026-11-24, Article 010 (Planning
-  Events, Learning Preferences), published 2026-11-24, and Article
-  011 (How We Build an App on Muse Spaces), published 2026-11-24.
+  Events, Learning Preferences), published 2026-11-24, Article
+  011 (How We Build an App on Muse Spaces), published 2026-11-24, and
+  Article 012 (How to Use a Dot as Your Chief of Staff), added 2026-12-16.
   The planned journey-article queue is empty again. Series 3 and 4 have no articles published
   yet.
 - **Skills:** none published. skills/README.md explains the shelf and the
@@ -31,8 +32,7 @@ practical.*
 - **Knowledge base:** resources/README.md holds the curated library (10
   resources — six seeded by Paul, four added by his agent) and
   learning-path.md arranges them into Stages 0–4 for future readers.
-- The repository is private; all content is written public-safe so it can
-  be shared later without a rewrite.
+- The repository is public; keep all examples generalized and public-safe.
 - **Maintenance experiment (2026-10-30):** agents may merge pull requests
   in this repository — see the merge policy in AGENTS.md.
 
@@ -53,6 +53,10 @@ practical.*
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-16** — Added Article 012 to Series 2: practical use of Dots for
+  reviewable project work, scheduled checks, and human approval boundaries.
+  Updated the canonical index, README, and pattern evidence in the same change.
 
 - **2026-10-30** — Repository designed (v3: human-friendly + AI-native)
   and seeded. Frame, Article 001, glossary (12 terms), patterns (6),

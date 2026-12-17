@@ -1,7 +1,7 @@
 {
   "name": "ai-playbook",
   "version": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-12-16",
   "series": [
     {
       "number": 1,
@@ -145,6 +145,25 @@
         "read-back",
         "silent-failure",
         "operations-loop"
+      ]
+    },
+    {
+      "number": 12,
+      "title": "How to Use a Dot as Your Chief of Staff",
+      "series": 2,
+      "path": "articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md",
+      "date": "2026-12-16",
+      "status": "Living",
+      "patterns": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "terms": [
+        "personal-agent",
+        "standing-rule",
+        "read-back"
       ]
     }
   ],
