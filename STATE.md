@@ -4,7 +4,7 @@
 working session, in the same commit as the work it describes when
 practical.*
 
-## Current state (2026-12-16)
+## Current state (2026-12-22)
 
 - Repository created by Paul on 2026-10-30 and seeded the same day with the
   v3 structure he approved: frame (AGENTS.md, README.md, index.json,
@@ -12,7 +12,9 @@ practical.*
 - **Series 1 — The Personal Agent:** Article 001 published (Living).
   Article 007 (Onboarding Someone Else) published out of order on
   2026-11-03 — a second person onboarded, written the week it
-  happened. Articles 002–006 remain planned (titles in index.json).
+  happened. Article 002 (Giving the Agent a Memory It Can Keep)
+  published 2026-12-22 at Paul's go-ahead. Articles 003–006 remain
+  planned (titles in index.json).
 - **Series 2–4:** named and described in index.json and the README.
   Series 2 has five articles: Article 008 (From Records to
   Workboards), published 2026-11-17, Article 009 (The Overview That
@@ -43,8 +45,6 @@ practical.*
   for this repository is live (Tuesdays, approved by Paul on 2026-10-30);
   its runs have shipped What is an embedding?, What is AI infrastructure?,
   What is inference?, What is an IDE?, and Article 008.
-- Article 002 — Giving the Agent a Memory It Can Keep (the Personal
-  Context OS story). Awaits Paul's go-ahead and his review of the draft.
 - Articles 003–006 in outline (see the design record in index.json's
   planned list).
 - The 2026-11-21 skills batch (twenty-one compact stories, one per skill
@@ -53,6 +53,13 @@ practical.*
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-22** — Article 002, Giving the Agent a Memory It Can Keep
+  (Series 1), written from the Personal Context OS story on record and
+  published at Paul's go-ahead; wired into the glossary (durable
+  context, context pack), patterns (1, 2 and 5 now also proved by
+  Article 002), the README, and index.json (moved from
+  planned_articles to articles). Articles 003–006 remain planned.
 
 - **2026-12-16** — Added Article 012 to Series 2: practical use of Dots for
   reviewable project work, scheduled checks, and human approval boundaries.
