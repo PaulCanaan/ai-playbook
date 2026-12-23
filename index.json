@@ -1,7 +1,7 @@
 {
   "name": "ai-playbook",
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "series": [
     {
       "number": 1,
@@ -19,7 +19,7 @@
       "number": 3,
       "title": "AI for Ministry Operations",
       "folder": "articles/series-3-ai-for-ministry-operations",
-      "description": "Building operations systems for churches, including Obsidian as a ministry knowledge base \u2014 written for other churches to copy."
+      "description": "Building operations systems for churches, including Obsidian as a ministry knowledge base — written for other churches to copy."
     },
     {
       "number": 4,
@@ -53,6 +53,25 @@
         "context",
         "side-chat",
         "orchestrator"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Giving the Agent a Memory It Can Keep",
+      "series": 1,
+      "path": "articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md",
+      "date": "2026-12-22",
+      "status": "Living",
+      "patterns": [
+        1,
+        2,
+        5
+      ],
+      "terms": [
+        "personal-context-os",
+        "durable-context",
+        "context-pack",
+        "markdown"
       ]
     },
     {
@@ -168,11 +187,6 @@
     }
   ],
   "planned_articles": [
-    {
-      "number": 2,
-      "title": "Giving the Agent a Memory It Can Keep",
-      "series": 1
-    },
     {
       "number": 3,
       "title": "Separating Memory from Management",

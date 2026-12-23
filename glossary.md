@@ -43,6 +43,10 @@ moment it acts: your identity, preferences, project state, and the
 conversation so far. The quality of the context decides the quality of the
 work.
 
+**Context pack** — A small, named bundle of context files loaded together
+for one kind of work, so the agent loads what the job needs instead of
+the whole memory every time.
+
 **Context window** — The amount of text, counted in tokens, that a model
 can hold in view at one time while it answers; anything outside it might
 as well not exist for that answer. Full article:
@@ -51,6 +55,10 @@ as well not exist for that answer. Full article:
 **Dashboard** — A surface that gathers the numbers for one job — balances, budgets, totals — so the whole picture is visible at a glance. It becomes a workboard when you can act on it, not just read it.
 **Debrief** — A short review after an event: what worked, what flexed, what to change — written into the standing instructions the same day, while it is still fresh.
 
+
+**Durable context** — The facts about a person that stay true across
+months: who they are, how they work, what they value, what their standing
+rules are. The opposite of today's status, which belongs in a tracker.
 
 **Embedding** — A list of numbers that stands for a piece of text by its
 meaning, so that pieces with similar meanings get similar numbers and a

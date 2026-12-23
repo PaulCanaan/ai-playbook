@@ -46,7 +46,7 @@ Onboarding an agent and building the system around it.
 | # | Article | Status |
 | --- | --- | --- |
 | 001 | [Onboarding a Personal Agent](articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md) | Living |
-| 002 | Giving the Agent a Memory It Can Keep | Planned |
+| 002 | [Giving the Agent a Memory It Can Keep](articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md) | Living |
 | 003 | Separating Memory from Management | Planned |
 | 004 | One Room per Project | Planned |
 | 005 | Guardrails That Keep You in Charge | Planned |

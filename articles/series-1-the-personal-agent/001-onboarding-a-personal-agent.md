@@ -114,5 +114,4 @@ Six patterns, recorded in full in [patterns.md](../../patterns.md):
 
 ---
 
-*Next in this series: Article 002 — Giving the Agent a Memory It Can Keep
-(planned).*
+*Next in this series: [Article 002 — Giving the Agent a Memory It Can Keep](002-giving-the-agent-a-memory-it-can-keep.md).*
