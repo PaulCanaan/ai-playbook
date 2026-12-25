@@ -57,7 +57,7 @@
     },
     {
       "number": 2,
-      "title": "Giving the Agent a Memory It Can Keep",
+      "title": "How Much Do I Want AI to Remember?",
       "series": 1,
       "path": "articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md",
       "date": "2026-12-22",
@@ -68,10 +68,8 @@
         5
       ],
       "terms": [
-        "personal-context-os",
-        "durable-context",
-        "context-pack",
-        "markdown"
+        "context",
+        "durable-context"
       ]
     },
     {
