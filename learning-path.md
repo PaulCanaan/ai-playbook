@@ -12,13 +12,13 @@ Read the plan as if you were standing in your kitchen. Do two dishes need the sa
 
 Afterward, choose one correction you’d want to keep. Owning one oven might matter every time. Getting home late on a particular evening might never come up again. You just made a decision about what an assistant should remember.
 
-[What I learned planning events](articles/series-2-your-agent-your-project-manager/010-planning-events-learning-preferences.md) · [How I handle memory](articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md)
+[What I learned planning events](ai-philosophy/010-what-if-we-skip-part-of-the-plan.md) · [How I handle memory](ai-philosophy/002-how-much-do-i-want-ai-to-remember.md)
 
 ## Three other ways in
 
-- **I keep repeating myself.** Try [one change to a recurring plan](articles/series-2-your-agent-your-project-manager/009-the-overview-that-maintains-itself.md). Look again tomorrow.
-- **My assistant says it’s done.** [Open the destination](articles/series-2-your-agent-your-project-manager/011-how-we-build-an-app-on-muse-spaces.md) and check one change yourself.
-- **I want to teach a friend.** [Let them choose the task](articles/series-1-the-personal-agent/007-onboarding-someone-else.md). See what they would change about your approach.
+- **I keep repeating myself.** Try [one change to a recurring plan](pro-tips/009-when-does-your-week-start.md). Look again tomorrow.
+- **My assistant says it’s done.** [Open the destination](pro-tips/011-the-app-was-empty.md) and check one change yourself.
+- **I want to teach a friend.** [Let them choose the task](ai-philosophy/007-whose-ai-assistant-are-we-setting-up.md). See what they would change about your approach.
 
 ## Optional reading for builders
 

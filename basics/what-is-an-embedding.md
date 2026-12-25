@@ -1,6 +1,7 @@
 ---
 title: "What Is an Embedding?"
 type: basics
+category: basics
 stage: 4
 date: 2026-10-30
 status: Living

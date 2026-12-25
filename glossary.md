@@ -30,7 +30,7 @@ A few words from the [stories](README.md) and the [optional reading](basics/READ
 
 **Debrief** — A short conversation after an event about what worked, what changed and what you would do again.
 
-**Dot** — The personal assistant I used in [the directory story](articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md).
+**Dot** — The personal assistant I used in [the directory story](pro-tips/012-delegating-to-ai.md).
 
 **Durable context** — The facts about a person that stay true across months: who they are, how they work, what they value, what their standing rules are. The opposite of today's status, which belongs in a tracker.
 
@@ -38,7 +38,7 @@ A few words from the [stories](README.md) and the [optional reading](basics/READ
 
 **GitHub** — A place to share files, compare recorded versions and review proposed changes. [How do I see what changed on GitHub?](basics/what-is-github.md)
 
-**Human agency** — Our ability to make choices and act on them. [Extending Human Agency](articles/series-4-learning-by-building/013-extending-human-agency.md). [Where my experiments started](articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md).
+**Human agency** — Our ability to make choices and act on them. [Extending Human Agency](ai-philosophy/013-extending-human-agency.md). [Where my experiments started](ai-philosophy/001-getting-to-know-my-personal-ai-assistant.md).
 
 **IDE** — An integrated development environment brings tools for writing and checking software together. [What’s an IDE, and who needs one?](basics/what-is-an-ide.md)
 
@@ -60,7 +60,7 @@ A few words from the [stories](README.md) and the [optional reading](basics/READ
 
 **Personal agent** — An AI agent you give ongoing responsibilities and context about your work. What it remembers depends on the setup.
 
-**Personal Context OS** — My shorthand for a set of private notes about how I work. [How I choose what goes in them](articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md).
+**Personal Context OS** — My shorthand for a set of private notes about how I work. [How I choose what goes in them](ai-philosophy/002-how-much-do-i-want-ai-to-remember.md).
 
 **Progressive disclosure** — Showing the choices a person needs now and keeping more detail within reach for later.
 

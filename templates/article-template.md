@@ -1,8 +1,7 @@
 ---
 entry: 0
 title: "Article Title"
-series: 0
-series_title: "Series Title"
+category: ai-philosophy
 date: YYYY-MM-DD
 status: Living
 patterns: []
@@ -12,7 +11,13 @@ terms: []
 # Article NNN — Article Title
 
 <!-- Remove this comment when drafting. The metadata above is required.
-The body is free prose. Choose a title someone might actually ask about.
+For Pro Tips, change category to pro-tips and include tool: "Tool name"
+or an accurate task label. Add a short summary to the catalog. Link the
+new piece from the home page and its category index.
+
+Let the title express a question, a specific claim or a useful outcome.
+A hot take should sound like something Paul is willing to defend.
+A tool tip should give the reader a way to check the result.
 
 An essay might follow an unresolved question. A story can linger over the
 moment a plan changed. A tip may need only an example and a way to check it.

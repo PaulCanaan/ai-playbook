@@ -1,4 +1,6 @@
-# Basics
+# The Basics
+
+[AI Playbook](../README.md) · [AI Philosophy](../ai-philosophy/README.md) · [Pro Tips](../pro-tips/README.md)
 
 Look up a question whenever it comes up. Each article starts with a short answer. Stop there if it gives you what you need.
 
@@ -28,4 +30,4 @@ Look up a question whenever it comes up. Each article starts with a short answer
 - [What’s an IDE, and who needs one?](what-is-an-ide.md)
 - [Where does the work happen when I use AI?](what-is-ai-infrastructure.md)
 
-[Back to the Playbook](../README.md) · [Glossary](../glossary.md)
+[Browse the glossary](../glossary.md)

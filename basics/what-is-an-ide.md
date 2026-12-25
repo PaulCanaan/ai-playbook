@@ -1,6 +1,7 @@
 ---
 title: "What Is an IDE?"
 type: basics
+category: basics
 track: tools
 stage: 3
 date: 2026-11-17
@@ -20,6 +21,6 @@ Your friend can use the IDE to find where that address came from and fix it. You
 
 If you want to explore the code yourself, an IDE is useful. If you’re reviewing the invitation, start on the phone.
 
-[What happened with my directory](../articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md)
+[What happened with my directory](../pro-tips/012-delegating-to-ai.md)
 
 [More questions](README.md) · [AI Playbook](../README.md)

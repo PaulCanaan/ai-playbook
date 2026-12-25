@@ -31,8 +31,7 @@ Paul seeded this list on 2026-10-30; his agent added four more the same day
 - **[AI Agent Book](https://github.com/bojieli/ai-agent-book)** (Bojie Li) —
   *Builder, in Chinese.* A complete book on AI agents — design principles
   and engineering practice — with full text, a compiled PDF, and code for
-  every chapter. **Why it's here:** the systematic treatment of the thing
-  Series 1 and 2 of this playbook are about: what an agent is, and how it
+  every chapter. **Why it's here:** a closer look at what an agent is and how it
   should be built.
 
 ## Frameworks — build agents of your own

@@ -1,6 +1,7 @@
 ---
 title: "What Is MCP?"
 type: basics
+category: basics
 stage: 1
 date: 2026-10-30
 status: Living
