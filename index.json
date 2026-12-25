@@ -25,7 +25,7 @@
       "number": 4,
       "title": "Learning by Building",
       "folder": "articles/series-4-learning-by-building",
-      "description": "What I’m learning about creativity by making things with AI. Essays to come."
+      "description": "What I’m learning about creativity, attention and human agency as I build things with AI."
     }
   ],
   "articles": [
@@ -156,6 +156,24 @@
         "dot",
         "personal-agent",
         "standing-rule"
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Extending Human Agency",
+      "series": 4,
+      "path": "articles/series-4-learning-by-building/013-extending-human-agency.md",
+      "date": "2026-12-25",
+      "status": "Living",
+      "patterns": [
+        3,
+        4
+      ],
+      "terms": [
+        "human-agency",
+        "scaffolding",
+        "cognitive-friction",
+        "progressive-disclosure"
       ]
     }
   ],

@@ -16,6 +16,8 @@ A few words from the [stories](README.md) and the [optional reading](basics/READ
 
 **Coding agent** — An AI assistant that can work with code, such as editing files or running tests in an authorized workspace.
 
+**Cognitive friction** — The extra mental effort of working out how to do what you intend, such as reconstructing a decision across several conversations.
+
 **Commit** — A saved version of a project with a message explaining the change.
 
 **Context** — The information available to the assistant when it works on a request.
@@ -36,7 +38,7 @@ A few words from the [stories](README.md) and the [optional reading](basics/READ
 
 **GitHub** — A place to share files, compare recorded versions and review proposed changes. [How do I see what changed on GitHub?](basics/what-is-github.md)
 
-**Human agency** — Our ability to make choices and act on them. [Where my experiments started](articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md).
+**Human agency** — Our ability to make choices and act on them. [Extending Human Agency](articles/series-4-learning-by-building/013-extending-human-agency.md). [Where my experiments started](articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md).
 
 **IDE** — An integrated development environment brings tools for writing and checking software together. [What’s an IDE, and who needs one?](basics/what-is-an-ide.md)
 
@@ -60,6 +62,8 @@ A few words from the [stories](README.md) and the [optional reading](basics/READ
 
 **Personal Context OS** — My shorthand for a set of private notes about how I work. [How I choose what goes in them](articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md).
 
+**Progressive disclosure** — Showing the choices a person needs now and keeping more detail within reach for later.
+
 **Prompt** — The question or instructions you give an assistant.
 
 **RAG** — Retrieval-augmented generation uses material found in a collection to help produce an answer. [How can AI answer from my notes with RAG?](basics/what-is-rag.md)
@@ -71,6 +75,8 @@ A few words from the [stories](README.md) and the [optional reading](basics/READ
 **Repository** — The files of a project and their recorded history. Often shortened to “repo.”
 
 **Rolling window** — A span of time that moves with you. My seven-day view starts today, whatever day of the week that happens to be.
+
+**Scaffolding** — Temporary help that lets someone take part in a task while learning to do more of it independently.
 
 **Side chat** — A conversation I keep for one project. Which details can carry over between conversations depends on the assistant and its settings.
 
