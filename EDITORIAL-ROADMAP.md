@@ -6,11 +6,11 @@
 
 > Let AI work for you, not work on you.
 
-I want to hold that thought alongside another one. The tools I use are already shaping my habits. What kind of change would I welcome, and what would I like to resist?
+In AP-06, “work on you” refers to the Holy Spirit’s work of sanctification. AP-11 takes up a different question about the habits we develop as we use AI.
 
 AI Philosophy is where I want to spend the most time on that question. Some of these titles take a position. Others describe experiments I’d like to try. The questions below are starting points for drafts.
 
-**Next up · AP-06 · Let AI Work for You, Not Work on You**
+**Next up · AP-07 · AI Helps Us Go Faster. We Can Actually Go Slower.**
 
 The first eight essays follow Paul’s hot takes in the order he shared them. The remaining fourteen are editorial suggestions to consider afterward.
 
@@ -18,7 +18,7 @@ The first eight essays follow Paul’s hot takes in the order he shared them. Th
 
 | Category | Published | Next | Editorial focus |
 | --- | --- | --- | --- |
-| [AI Philosophy](ai-philosophy/README.md) | AP-01–05 | AP-06 | Essays, personal experience and arguments worth challenging |
+| [AI Philosophy](ai-philosophy/README.md) | AP-01–06 | AP-07 | Essays, personal experience and arguments worth challenging |
 | [The Basics](basics/README.md) | TB-01–14 | TB-15 | Explain a term when it helps someone follow a conversation |
 | [Pro Tips](pro-tips/README.md) | PT-01–04 | PT-05 | Try a task in a specific tool and show how to check the result |
 
@@ -28,9 +28,9 @@ Each category starts at 01. The prefix keeps references clear across categories.
 
 [AP-05 · Extending Human Agency](ai-philosophy/05-extending-human-agency.md) ended with a question about what gets our attention. These eight essays pick up there.
 
-### AP-06 · Let AI Work for You, Not Work on You
+**Published · [AP-06 · Let AI Work for You, Not Work on You](ai-philosophy/06-let-ai-work-for-you-not-work-on-you.md)**
 
-Start with the question of who sets the agenda. If tools shape our habits, can I really keep AI from working on me? Imagine opening an assistant to clear the afternoon for a walk and spending the afternoon following up on everything it suggested. At what point did I start working for my assistant? Return to the habits behind that question in AP-11.
+I’d recommend asking AI to help you find a counselor. I wouldn’t recommend asking it to be your counselor.
 
 ### AP-07 · AI Helps Us Go Faster. We Can Actually Go Slower.
 
@@ -77,6 +77,22 @@ How much simultaneous work do you have to manage before several AI subscriptions
 I’m all for token efficiency. That’s one reason I like sharing what worked, what failed and what I’d try differently.
 
 Follow one hard-earned tip from an experiment into somebody else’s hands. Start with the [empty app in Muse Spaces](pro-tips/03-the-app-was-empty.md). If a reader can check one saved record before repeating a failed sync, what have we saved between us? Count unnecessary retries alongside the tokens it takes to explain the lesson clearly. When is repeating the experiment part of how someone learns?
+
+## More hot takes from Paul · Working titles
+
+Consider these before the suggested essays. They have no assigned slots yet. Keep all three separate from AP-06.
+
+**Will AI Widen the Agency Gap?**
+
+Will AI increase human agency or decrease it? Paul’s hypothesis is that the gap will widen. Lifelong learners may expand what they can do while others grow less willing to make an effort and less creative. Consider how the same person could experience both outcomes in different areas of life. What would count as evidence against that prediction?
+
+**Borrowed Knowledge Is Not True Knowledge**
+
+If I ask AI for a summary of a book I’ve never read, I still haven’t read the book. Revisiting a book I’ve already read is a different situation. Explore the distinction between knowing what someone says about an author and having followed the author’s argument for myself.
+
+**Don’t Let AI Do Your Writing for You**
+
+Develop Paul’s conviction that reading and writing are two things we should keep doing ourselves. With AP-14, examine the tension in this Playbook’s own drafting history. Where does editing help clarify a thought, and when does an assistant take over the thinking that happens in writing?
 
 ## Season 2 · Suggested essays on writing, learning and delegation
 

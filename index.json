@@ -146,6 +146,25 @@
       ]
     },
     {
+      "id": "AP-06",
+      "number": 6,
+      "category": "ai-philosophy",
+      "title": "Let AI Work for You, Not Work on You",
+      "theme": "Sanctification",
+      "season": 1,
+      "status": "Living",
+      "origin": "paul",
+      "path": "ai-philosophy/06-let-ai-work-for-you-not-work-on-you.md",
+      "date": "2026-12-25",
+      "patterns": [],
+      "terms": [
+        "sanctification",
+        "idolatry"
+      ],
+      "summary": "I’d recommend asking AI to help you find a counselor. I wouldn’t recommend asking it to be your counselor.",
+      "legacy_paths": []
+    },
+    {
       "number": 1,
       "title": "What Am I Supposed to Do with This Dashboard?",
       "path": "pro-tips/01-dashboard.md",
@@ -242,16 +261,6 @@
     }
   ],
   "planned_articles": [
-    {
-      "id": "AP-06",
-      "number": 6,
-      "category": "ai-philosophy",
-      "title": "Let AI Work for You, Not Work on You",
-      "theme": "Agency",
-      "season": 1,
-      "status": "Planned",
-      "origin": "paul"
-    },
     {
       "id": "AP-07",
       "number": 7,
@@ -737,6 +746,21 @@
   ],
   "planned_basics": [],
   "backlog": [
+    {
+      "category": "ai-philosophy",
+      "title": "Will AI Widen the Agency Gap?",
+      "origin": "paul"
+    },
+    {
+      "category": "ai-philosophy",
+      "title": "Borrowed Knowledge Is Not True Knowledge",
+      "origin": "paul"
+    },
+    {
+      "category": "ai-philosophy",
+      "title": "Don’t Let AI Do Your Writing for You",
+      "origin": "paul"
+    },
     {
       "title": "Separating Memory from Management",
       "category": "pro-tips",

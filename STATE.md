@@ -9,7 +9,7 @@ practical.*
 - Repository created by Paul on 2026-10-30 and seeded the same day with the
   v3 structure he approved: frame (AGENTS.md, README.md, index.json,
   templates), Article 001, glossary, patterns, and the skills shelf.
-- **Catalog v3** assigns category-local IDs. AI Philosophy AP-01–05,
+- **Catalog v3** assigns category-local IDs. AI Philosophy AP-01–06,
   The Basics TB-01–14 and Pro Tips PT-01–04 are published.
   Prior series numbers in the session log are historical. The catalog
   records the old paths, which point directly to the current articles.
@@ -29,17 +29,26 @@ practical.*
 
 ## Next candidates
 
-- [Editorial roadmap](EDITORIAL-ROADMAP.md) reserves AP-06 through AP-27.
-  Start with AP-06, Let AI Work for You, Not Work on You. Paul’s eight
+- [Editorial roadmap](EDITORIAL-ROADMAP.md) reserves AP-07 through AP-27.
+  Next is AP-07 on going slower. Paul’s eight
   takes come first in his order (AP-06–13). Editorial suggestions begin
   with AP-14, Whose Writing Is It Anyway? TB-15 and PT-05 remain open.
-  Four earlier outlines remain in the catalog backlog without new IDs.
+  Three additional ideas from Paul on agency, reading and writing are in
+  the backlog alongside four earlier outlines. Revisit these before AP-14.
 - The 2026-11-21 skills batch (twenty-one compact stories, one per skill
   the owner and agent built together) is queued in the story log, but it
   has no series, article numbers, or order on record yet — shipping it
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — Added three separate discussion ideas to the roadmap
+  without moving numbered essays. Titles are provisional.
+
+- **2026-12-25** — Paul clarified AP-06. Its central claim concerns the Holy
+  Spirit’s work of sanctification. The essay distinguishes help finding a
+  counselor from treating a chatbot as one. The late-night conversation
+  and apology are illustrations. Keep the agency and literacy debate separate.
 
 - **2026-12-25** — Prioritized Paul’s eight takes in the unpublished queue.
   AP-10 treats July and September 2026 as observations about wider use.
