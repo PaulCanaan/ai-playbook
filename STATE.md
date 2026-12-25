@@ -33,13 +33,17 @@ practical.*
   Next is AP-07 on going slower. Paul’s eight
   takes come first in his order (AP-06–13). Editorial suggestions begin
   with AP-14, Whose Writing Is It Anyway? TB-15 and PT-05 remain open.
-  Four earlier outlines remain in the catalog backlog without new IDs.
+  Three additional ideas from Paul on agency, reading and writing are in
+  the backlog alongside four earlier outlines. Revisit these before AP-14.
 - The 2026-11-21 skills batch (twenty-one compact stories, one per skill
   the owner and agent built together) is queued in the story log, but it
   has no series, article numbers, or order on record yet — shipping it
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — Added three separate discussion ideas to the roadmap
+  without moving numbered essays. Titles are provisional.
 
 - **2026-12-25** — Paul clarified AP-06. Its central claim concerns the Holy
   Spirit’s work of sanctification. The essay distinguishes help finding a

@@ -78,6 +78,22 @@ I’m all for token efficiency. That’s one reason I like sharing what worked, 
 
 Follow one hard-earned tip from an experiment into somebody else’s hands. Start with the [empty app in Muse Spaces](pro-tips/03-the-app-was-empty.md). If a reader can check one saved record before repeating a failed sync, what have we saved between us? Count unnecessary retries alongside the tokens it takes to explain the lesson clearly. When is repeating the experiment part of how someone learns?
 
+## More hot takes from Paul · Working titles
+
+Consider these before the suggested essays. They have no assigned slots yet. Keep all three separate from AP-06.
+
+**Will AI Widen the Agency Gap?**
+
+Will AI increase human agency or decrease it? Paul’s hypothesis is that the gap will widen. Lifelong learners may expand what they can do while others grow less willing to make an effort and less creative. Consider how the same person could experience both outcomes in different areas of life. What would count as evidence against that prediction?
+
+**Borrowed Knowledge Is Not True Knowledge**
+
+If I ask AI for a summary of a book I’ve never read, I still haven’t read the book. Revisiting a book I’ve already read is a different situation. Explore the distinction between knowing what someone says about an author and having followed the author’s argument for myself.
+
+**Don’t Let AI Do Your Writing for You**
+
+Develop Paul’s conviction that reading and writing are two things we should keep doing ourselves. With AP-14, examine the tension in this Playbook’s own drafting history. Where does editing help clarify a thought, and when does an assistant take over the thinking that happens in writing?
+
 ## Season 2 · Suggested essays on writing, learning and delegation
 
 ### AP-14 · Whose Writing Is It Anyway?

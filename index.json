@@ -747,6 +747,21 @@
   "planned_basics": [],
   "backlog": [
     {
+      "category": "ai-philosophy",
+      "title": "Will AI Widen the Agency Gap?",
+      "origin": "paul"
+    },
+    {
+      "category": "ai-philosophy",
+      "title": "Borrowed Knowledge Is Not True Knowledge",
+      "origin": "paul"
+    },
+    {
+      "category": "ai-philosophy",
+      "title": "Don’t Let AI Do Your Writing for You",
+      "origin": "paul"
+    },
+    {
       "title": "Separating Memory from Management",
       "category": "pro-tips",
       "legacy_number": 3
