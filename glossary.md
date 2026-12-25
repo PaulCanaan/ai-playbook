@@ -36,6 +36,8 @@ A few words from the [stories](README.md) and the [optional reading](basics/READ
 
 **Embedding** — A numerical representation that can help find related passages. [Can an embedding help find an idea I worded differently?](basics/07-what-is-an-embedding.md)
 
+**Formation** — The process by which our habits, desires and character take shape over time. [What am I practicing?](ai-philosophy/06-let-ai-work-for-you-not-work-on-you.md)
+
 **GitHub** — A place to share files, compare recorded versions and review proposed changes. [How do I see what changed on GitHub?](basics/09-what-is-github.md)
 
 **Human agency** — Our ability to make choices and act on them. [Extending Human Agency](ai-philosophy/05-extending-human-agency.md). [Where my experiments started](ai-philosophy/01-getting-to-know-my-personal-ai-assistant.md).

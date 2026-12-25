@@ -10,7 +10,7 @@ I want to hold that thought alongside another one. The tools I use are already s
 
 AI Philosophy is where I want to spend the most time on that question. Some of these titles take a position. Others describe experiments I’d like to try. The questions below are starting points for drafts.
 
-**Next up · AP-06 · Let AI Work for You, Not Work on You**
+**Next up · AP-07 · AI Helps Us Go Faster. We Can Actually Go Slower.**
 
 The first eight essays follow Paul’s hot takes in the order he shared them. The remaining fourteen are editorial suggestions to consider afterward.
 
@@ -18,7 +18,7 @@ The first eight essays follow Paul’s hot takes in the order he shared them. Th
 
 | Category | Published | Next | Editorial focus |
 | --- | --- | --- | --- |
-| [AI Philosophy](ai-philosophy/README.md) | AP-01–05 | AP-06 | Essays, personal experience and arguments worth challenging |
+| [AI Philosophy](ai-philosophy/README.md) | AP-01–06 | AP-07 | Essays, personal experience and arguments worth challenging |
 | [The Basics](basics/README.md) | TB-01–14 | TB-15 | Explain a term when it helps someone follow a conversation |
 | [Pro Tips](pro-tips/README.md) | PT-01–04 | PT-05 | Try a task in a specific tool and show how to check the result |
 
@@ -28,9 +28,9 @@ Each category starts at 01. The prefix keeps references clear across categories.
 
 [AP-05 · Extending Human Agency](ai-philosophy/05-extending-human-agency.md) ended with a question about what gets our attention. These eight essays pick up there.
 
-### AP-06 · Let AI Work for You, Not Work on You
+**Published · [AP-06 · Let AI Work for You, Not Work on You](ai-philosophy/06-let-ai-work-for-you-not-work-on-you.md)**
 
-Start with the question of who sets the agenda. If tools shape our habits, can I really keep AI from working on me? Imagine opening an assistant to clear the afternoon for a walk and spending the afternoon following up on everything it suggested. At what point did I start working for my assistant? Return to the habits behind that question in AP-11.
+I asked AI to help me decide what to write next. How did its suggestion become my assignment?
 
 ### AP-07 · AI Helps Us Go Faster. We Can Actually Go Slower.
 

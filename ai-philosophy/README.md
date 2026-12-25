@@ -28,4 +28,8 @@ When does a choice I made once become a preference AI should remember?
 
 AI can work on several projects at once. What happens to my attention when they all need a decision?
 
+### [06 · Let AI Work for You, Not Work on You](06-let-ai-work-for-you-not-work-on-you.md)
+
+I asked AI to help me decide what to write next. How did its suggestion become my assignment?
+
 [What’s next in AI Philosophy?](../EDITORIAL-ROADMAP.md)

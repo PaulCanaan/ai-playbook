@@ -9,7 +9,7 @@ practical.*
 - Repository created by Paul on 2026-10-30 and seeded the same day with the
   v3 structure he approved: frame (AGENTS.md, README.md, index.json,
   templates), Article 001, glossary, patterns, and the skills shelf.
-- **Catalog v3** assigns category-local IDs. AI Philosophy AP-01–05,
+- **Catalog v3** assigns category-local IDs. AI Philosophy AP-01–06,
   The Basics TB-01–14 and Pro Tips PT-01–04 are published.
   Prior series numbers in the session log are historical. The catalog
   records the old paths, which point directly to the current articles.
@@ -29,8 +29,8 @@ practical.*
 
 ## Next candidates
 
-- [Editorial roadmap](EDITORIAL-ROADMAP.md) reserves AP-06 through AP-27.
-  Start with AP-06, Let AI Work for You, Not Work on You. Paul’s eight
+- [Editorial roadmap](EDITORIAL-ROADMAP.md) reserves AP-07 through AP-27.
+  Next is AP-07 on going slower. Paul’s eight
   takes come first in his order (AP-06–13). Editorial suggestions begin
   with AP-14, Whose Writing Is It Anyway? TB-15 and PT-05 remain open.
   Four earlier outlines remain in the catalog backlog without new IDs.
@@ -40,6 +40,10 @@ practical.*
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — AP-06 follows the actual change in editorial priorities
+  with a gardening illustration and a reflection on discernment. The
+  weekly planning exercise is proposed. AP-14 remains on the roadmap.
 
 - **2026-12-25** — Prioritized Paul’s eight takes in the unpublished queue.
   AP-10 treats July and September 2026 as observations about wider use.

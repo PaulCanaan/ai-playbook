@@ -10,9 +10,9 @@ I’m curious about what happens to **us** as we get used to asking.
 
 This is where I spend most of my time in the Playbook. I’ll share a few hot takes here. I’d be curious to hear where your experience leads you to a different conclusion.
 
-> I can have several AI agents working on different things at the same time. So far I’ve only managed to be one Paul.
+> A reminder can get me over to the plant. Once I’m there, I need to pay attention to the plant.
 
-**Featured · [AP-05 · Extending Human Agency](ai-philosophy/05-extending-human-agency.md)**
+**Featured · [AP-06 · Let AI Work for You, Not Work on You](ai-philosophy/06-let-ai-work-for-you-not-work-on-you.md)**
 
 [Explore the editorial roadmap](EDITORIAL-ROADMAP.md)
 
@@ -20,6 +20,7 @@ This is where I spend most of my time in the Playbook. I’ll share a few hot ta
 - [AP-02 · How Much Do I Want AI to Remember?](ai-philosophy/02-how-much-do-i-want-ai-to-remember.md)
 - [AP-03 · Whose AI Assistant Are We Setting Up?](ai-philosophy/03-whose-ai-assistant-are-we-setting-up.md)
 - [AP-04 · What If We Skip Part of the Plan?](ai-philosophy/04-what-if-we-skip-part-of-the-plan.md)
+- [AP-05 · Extending Human Agency](ai-philosophy/05-extending-human-agency.md)
 
 ## [The Basics](basics/README.md)
 
