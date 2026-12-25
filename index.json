@@ -269,7 +269,8 @@
       "title": "What Is a Token?",
       "path": "basics/what-is-a-token.md",
       "stage": 1,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "Why count tokens when we already have words?"
     },
     {
       "slug": "what-is-a-context-window",

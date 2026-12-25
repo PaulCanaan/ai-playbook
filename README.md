@@ -22,7 +22,7 @@ If you come across an unfamiliar word, there’s a [glossary](glossary.md) and a
 <summary>Look up a concept or tool</summary>
 
 - [Why does a language model sound so sure?](basics/what-is-an-llm.md)
-- [What Is a Token?](basics/what-is-a-token.md)
+- [Why count tokens when we already have words?](basics/what-is-a-token.md)
 - [What Is a Context Window?](basics/what-is-a-context-window.md)
 - [What Is a CLI?](basics/what-is-a-cli.md)
 - [What Is an API?](basics/what-is-an-api.md)
