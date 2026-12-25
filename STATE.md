@@ -9,21 +9,10 @@ practical.*
 - Repository created by Paul on 2026-10-30 and seeded the same day with the
   v3 structure he approved: frame (AGENTS.md, README.md, index.json,
   templates), Article 001, glossary, patterns, and the skills shelf.
-- **Series 1 — The Personal Agent:** Article 001 published (Living).
-  Article 007 (Onboarding Someone Else) published out of order on
-  2026-11-03 — a second person onboarded, written the week it
-  happened. Article 002 (Giving the Agent a Memory It Can Keep)
-  published 2026-12-22 at Paul's go-ahead. Articles 003–006 remain
-  planned (titles in index.json).
-- **Series 2–4:** named and described in index.json and the README.
-  Series 2 has five articles: Article 008 (From Records to
-  Workboards), published 2026-11-17, Article 009 (The Overview That
-  Maintains Itself), published 2026-11-24, Article 010 (Planning
-  Events, Learning Preferences), published 2026-11-24, Article
-  011 (How We Build an App on Muse Spaces), published 2026-11-24, and
-  Article 012 (How to Use a Dot as Your Chief of Staff), added 2026-12-16.
-  Four outlines remain, with no ready drafts. Series 3 and 4 have no articles published
-  yet.
+- **Essays:** 001, 002 and 007 in Series 1, plus 008–012 in Series 2.
+  Articles 003–006 are outlines. Series 3 and 4 are open for future stories.
+  See [the archive](README.md) for current titles. Older log entries retain
+  the titles used at publication.
 - **Skills:** none published. skills/README.md explains the shelf and the
   publishing rule.
 - **Basics:** the concept layer is live — basics/ holds fourteen articles
@@ -33,7 +22,7 @@ practical.*
   basics queue is now empty.
 - **Knowledge base:** resources/README.md holds the curated library (10
   resources — six seeded by Paul, four added by his agent) and
-  learning-path.md arranges them into Stages 0–4 for future readers.
+  learning-path.md offers a dinner experiment and optional technical reading.
 - The repository is public; keep all examples generalized and public-safe.
 - **Maintenance experiment (2026-10-30):** agents may merge pull requests
   in this repository — see the merge policy in AGENTS.md.
@@ -53,6 +42,12 @@ practical.*
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — Rewrote the eight published essays and fourteen Basics.
+  Kept original dates, paths and numbering. The glossary and two reader
+  indexes link to the shorter explanations. Omitted an unresolved parking
+  detail from 010 and generalized identifying details in 007. Future editors
+  should follow AGENTS.md and consult the original source for new stories.
 
 - **2026-12-25** — Revised the editorial guidance and template before the
   article pass. Added question-led navigation and a no-code dinner exercise.
