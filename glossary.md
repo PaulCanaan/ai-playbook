@@ -36,13 +36,15 @@ A few words from the [stories](README.md) and the [optional reading](basics/READ
 
 **Embedding** — A numerical representation that can help find related passages. [Can an embedding help find an idea I worded differently?](basics/07-what-is-an-embedding.md)
 
-**Formation** — The process by which our habits, desires and character take shape over time. [What am I practicing?](ai-philosophy/06-let-ai-work-for-you-not-work-on-you.md)
+**Formation** — The process by which our habits, desires and character take shape over time.
 
 **GitHub** — A place to share files, compare recorded versions and review proposed changes. [How do I see what changed on GitHub?](basics/09-what-is-github.md)
 
 **Human agency** — Our ability to make choices and act on them. [Extending Human Agency](ai-philosophy/05-extending-human-agency.md). [Where my experiments started](ai-philosophy/01-getting-to-know-my-personal-ai-assistant.md).
 
 **IDE** — An integrated development environment brings tools for writing and checking software together. [What’s an IDE, and who needs one?](basics/13-what-is-an-ide.md)
+
+**Idolatry** — Giving a created thing the place that belongs to the Creator (Romans 1:25). [AP-06](ai-philosophy/06-let-ai-work-for-you-not-work-on-you.md)
 
 **Inference** — Running a trained model on an input to produce an output. [What does inference mean while I wait for an answer?](basics/05-what-is-inference.md)
 
@@ -77,6 +79,8 @@ A few words from the [stories](README.md) and the [optional reading](basics/READ
 **Repository** — The files of a project and their recorded history. Often shortened to “repo.”
 
 **Rolling window** — A span of time that moves with you. My seven-day view starts today, whatever day of the week that happens to be.
+
+**Sanctification** — The Holy Spirit’s work of making us holy, forming us into the likeness of Jesus (2 Corinthians 3:18). [AP-06](ai-philosophy/06-let-ai-work-for-you-not-work-on-you.md)
 
 **Scaffolding** — Temporary help that lets someone take part in a task while learning to do more of it independently.
 

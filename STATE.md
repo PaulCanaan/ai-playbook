@@ -41,9 +41,10 @@ practical.*
 
 ## Session log
 
-- **2026-12-25** — AP-06 follows the actual change in editorial priorities
-  with a gardening illustration and a reflection on discernment. The
-  weekly planning exercise is proposed. AP-14 remains on the roadmap.
+- **2026-12-25** — Paul clarified AP-06. Its central claim concerns the Holy
+  Spirit’s work of sanctification. The essay distinguishes help finding a
+  counselor from treating a chatbot as one. The late-night conversation
+  and apology are illustrations. Keep the agency and literacy debate separate.
 
 - **2026-12-25** — Prioritized Paul’s eight takes in the unpublished queue.
   AP-10 treats July and September 2026 as observations about wider use.

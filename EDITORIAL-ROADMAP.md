@@ -6,7 +6,7 @@
 
 > Let AI work for you, not work on you.
 
-I want to hold that thought alongside another one. The tools I use are already shaping my habits. What kind of change would I welcome, and what would I like to resist?
+In AP-06, “work on you” refers to the Holy Spirit’s work of sanctification. AP-11 takes up a different question about the habits we develop as we use AI.
 
 AI Philosophy is where I want to spend the most time on that question. Some of these titles take a position. Others describe experiments I’d like to try. The questions below are starting points for drafts.
 
@@ -30,7 +30,7 @@ Each category starts at 01. The prefix keeps references clear across categories.
 
 **Published · [AP-06 · Let AI Work for You, Not Work on You](ai-philosophy/06-let-ai-work-for-you-not-work-on-you.md)**
 
-I asked AI to help me decide what to write next. How did its suggestion become my assignment?
+I’d recommend asking AI to help you find a counselor. I wouldn’t recommend asking it to be your counselor.
 
 ### AP-07 · AI Helps Us Go Faster. We Can Actually Go Slower.
 

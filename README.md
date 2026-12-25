@@ -10,7 +10,7 @@ I’m curious about what happens to **us** as we get used to asking.
 
 This is where I spend most of my time in the Playbook. I’ll share a few hot takes here. I’d be curious to hear where your experience leads you to a different conclusion.
 
-> A reminder can get me over to the plant. Once I’m there, I need to pay attention to the plant.
+> I might even sound like a very patient person by the time we’re done editing it. What would it take for me to actually become patient?
 
 **Featured · [AP-06 · Let AI Work for You, Not Work on You](ai-philosophy/06-let-ai-work-for-you-not-work-on-you.md)**
 

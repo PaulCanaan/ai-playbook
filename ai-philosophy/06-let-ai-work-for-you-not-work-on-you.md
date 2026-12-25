@@ -6,72 +6,70 @@ category: ai-philosophy
 date: 2026-12-25
 status: Living
 patterns: []
-terms: [human-agency, formation]
+terms: [sanctification, idolatry]
 ---
 
 # 06 · Let AI Work for You, Not Work on You
 
-You were supposed to be reading a different article.
+*Can you help me find a counselor?*
 
-I asked ChatGPT to go through our previous conversations and identify some of my hot takes on AI. We brainstormed an editorial roadmap for this Playbook, and ChatGPT suggested that I write an article called *Whose Writing Is It Anyway?*
+*Can you be my counselor?*
 
-Considering how much AI has contributed to the writing of this Playbook, you can see why it suggested that one. I went ahead and had it add the roadmap to GitHub.
+I’d recommend asking AI the first question. I wouldn’t recommend asking it the second.
 
-Then I wrote out eight of my own hot takes. The first one was “Let AI work for you, not work on you.”
+If you’ve read much of this Playbook, you know I’m pretty enthusiastic about what AI can do. I’ve even been experimenting with having a personal AI assistant serve as my [chief of staff](../pro-tips/04-delegating-to-ai.md). So where would I draw the line?
 
-ChatGPT worked all eight into the roadmap. Guess which article it recommended I write next?
+Here’s one of my hot takes.
 
-*Whose Writing Is It Anyway?*
+**Let AI work for you, not work on you.**
 
-Well, that’s a very good question.
+As a follower of Jesus, I believe it’s the Holy Spirit’s job to work on me. There’s a theological term for that. It’s called *sanctification*.
 
-I told ChatGPT, “Start with my hot takes first. Your ideas go after.”
+## Free counseling?
 
-And here we are.
+I can understand the appeal. Counseling can be expensive. And if you’re lying awake at two in the morning trying to make sense of a conversation you had earlier that day, who’s going to be up at that hour to listen to you?
 
-## I asked for it
+Your phone is right there.
 
-To be fair, I had asked ChatGPT for a recommendation. I had even approved the roadmap. Somewhere between brainstorming what I *could* write and looking at the list to see what I *should* write, a suggestion had become an assignment.
+In a [2026 KFF survey](https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-ai-for-health-information-and-advice/), 16% of U.S. adults said they’d used AI for mental health information or advice in the past year. What caught my attention was a more specific finding. **Nine percent of U.S. adults** said they’d used AI for support or to talk through personal mental health concerns the way they might with a companion.
 
-I wonder how often I do that.
+That leaves quite a bit we don’t know. How many were using a free chatbot in place of counseling? How many were trying to put into words something they wanted to bring up with their counselor the next morning?
 
-A few months ago, I asked AI to help me organize my week. One of the things I wanted was to get through the day without having to constantly decide what to do next. I already had a pretty good idea of how I wanted to spend my mornings, when I wanted to work out and which day of the week I’d set aside to water my plants.
+I think there’s a meaningful difference between the two. The [American Psychological Association](https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-chatbots-wellness-apps) also advises against using a chatbot as a substitute for a qualified mental health professional.
 
-Monday, by the way.
+If someone can’t afford counseling, telling them to find a counselor leaves them with the same problem. So here’s a question for those of us in the church. Could we help pay for the appointment? And who’s going to pick up the phone when they call?
 
-Now, if you have houseplants, you probably have a question for me. How do I know all my plants need water on Monday?
+## Whose image?
 
-I don’t.
+The more human AI sounds, the more I think we need to revisit a very basic question. What makes us human?
 
-A reminder can get me over to the plant. Once I’m there, I need to pay attention to the plant. I can pick up the pot, feel how heavy it is, check the soil and decide to leave it alone for a few more days.
+Genesis 1:26–28 tells us that God created human beings in His image. We’ve gotten pretty good at making things in our own likeness. We can even get a machine to sound like us. But our ability to make something sound like a human being doesn’t make it a fellow image bearer of God.
 
-Suppose I did that and walked away without watering a single plant. Did I do what I set out to do?
+Think back to that conversation that’s keeping me up at two in the morning. The person I’m having such a hard time getting along with bears the image of God. The chatbot I’m getting along with just fine doesn’t.
 
-If you looked at my to-do list, you’d probably say no. If you asked me how my plants were doing, we’d be having a different conversation.
+Suppose I was impatient with them. I could ask AI to help me word an apology. I might even sound like a very patient person by the time we’re done editing it.
 
-And here’s the part I find interesting. Every Monday I spend a little time paying attention to what each plant needs, I’m learning to be a gardener.
+What would it take for me to actually become patient?
 
-## What am I practicing?
+Patience is part of the fruit of the Spirit (Galatians 5:22–23). And I find it interesting that just a few verses after Paul tells us to keep in step with the Spirit, he tells us what to do when we find someone caught in sin. Restore that person gently. Watch yourself. Carry one another’s burdens (Galatians 5:25–6:2).
 
-In [Extending Human Agency](05-extending-human-agency.md), I wrote about our ability to make choices and act on them. As a follower of Jesus, I have another question about agency. What kind of person am I becoming as I exercise it?
+Apparently, the Holy Spirit’s work in my life has a whole lot to do with how I treat the person sitting across from me.
 
-I think about the way the apostle Paul connects the renewing of our minds with our ability to discern the will of God in Romans 12:1–2. He’s writing to people who have received the mercies of God, inviting them to offer their bodies to God as a living sacrifice. What does it look like to offer my body to God on a Monday morning?
+I’m grateful for the role a counselor can play in helping someone work through pain. And I need brothers and sisters in Christ who will bear my burdens and, at times, point out how I’ve contributed to somebody else’s. Saying that sanctification is the work of the Holy Spirit gives me every reason to welcome the people He works through.
 
-It’s entirely possible for me to put Bible reading on my calendar, ask AI to remind me and check it off when I’m done. But if I read a passage about loving my neighbor and somebody comes to mind, what do I do with the rest of my morning?
+## When a good thing becomes ultimate
 
-I may have to move a few things around on that beautifully organized calendar.
+In 2 Corinthians 3:18, Paul brings us back to the language of image. As we behold the glory of the Lord, we’re being transformed into His image. And where does that transformation come from? From the Lord, the Spirit.
 
-That’s where my own hot take gives me a little trouble. If the way I use AI is shaping my habits, then in some sense it’s already working on me. Even the simple act of asking what I should do next gives me an opportunity to practice something. I can practice doing whatever comes up first on the list. I can also practice discerning whether it belongs there in the first place.
+Now consider the direction of the exchange in Romans 1:25. We give to a created thing the worship and service that belong to the Creator.
 
-Next time I ask AI to help me plan my week, I’d like to try answering one question before I read its suggestions.
+AI is a good tool. When I take a good thing and make it ultimate, I have an idolatry problem.
 
-**Who or what needs my attention this week?**
+I don’t think asking a chatbot for help on a hard night automatically amounts to idolatry. The question gets much closer to home for me when I ask whose judgment I’m willing to let stand. Suppose my assistant has heard my side of the story and assured me that I was perfectly justified. Am I still willing to hear from the person I hurt? Am I willing to let the Holy Spirit convict me of sin?
 
-I’m open to having my mind changed. I’d just like to give myself a chance to answer.
+I can ask AI to help me find the words *I’m sorry*.
 
-By the way, *Whose Writing Is It Anyway?* is still on the [roadmap](../EDITORIAL-ROADMAP.md).
-
-It’s number fourteen.
+I’m asking the Holy Spirit to make me more like Jesus. I hope the next time we sit down to talk, the person I apologized to gets to experience a little more of His patience in me.
 
 ---
 
