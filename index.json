@@ -97,19 +97,17 @@
     },
     {
       "number": 8,
-      "title": "From Records to Workboards",
+      "title": "What Am I Supposed to Do with This Dashboard?",
       "series": 2,
       "path": "articles/series-2-your-agent-your-project-manager/008-from-records-to-workboards.md",
       "date": "2026-11-17",
       "status": "Living",
       "patterns": [
-        1,
         5
       ],
       "terms": [
-        "workboard",
         "dashboard",
-        "kanban"
+        "workboard"
       ]
     },
     {
