@@ -10,9 +10,9 @@ I’m curious about what happens to **us** as we get used to asking.
 
 This is where I spend most of my time in the Playbook. I’ll share a few hot takes here. I’d be curious to hear where your experience leads you to a different conclusion.
 
-> I might even sound like a very patient person by the time we’re done editing it. What would it take for me to actually become patient?
+> Honestly, I’ve taken on more projects since I started using AI. That’s why I said we **CAN** go slower.
 
-**Featured · [AP-06 · Let AI Work for You, Not Work on You](ai-philosophy/06-let-ai-work-for-you-not-work-on-you.md)**
+**Featured · [AP-07 · AI Helps Us Go Faster. We Can Actually Go Slower.](ai-philosophy/07-ai-helps-us-go-faster-we-can-actually-go-slower.md)**
 
 [Explore the editorial roadmap](EDITORIAL-ROADMAP.md)
 
@@ -21,6 +21,7 @@ This is where I spend most of my time in the Playbook. I’ll share a few hot ta
 - [AP-03 · Whose AI Assistant Are We Setting Up?](ai-philosophy/03-whose-ai-assistant-are-we-setting-up.md)
 - [AP-04 · What If We Skip Part of the Plan?](ai-philosophy/04-what-if-we-skip-part-of-the-plan.md)
 - [AP-05 · Extending Human Agency](ai-philosophy/05-extending-human-agency.md)
+- [AP-06 · Let AI Work for You, Not Work on You](ai-philosophy/06-let-ai-work-for-you-not-work-on-you.md)
 
 ## [The Basics](basics/README.md)
 

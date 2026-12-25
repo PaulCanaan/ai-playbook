@@ -165,6 +165,22 @@
       "legacy_paths": []
     },
     {
+      "id": "AP-07",
+      "number": 7,
+      "category": "ai-philosophy",
+      "title": "AI Helps Us Go Faster. We Can Actually Go Slower.",
+      "theme": "Purpose",
+      "season": 1,
+      "status": "Living",
+      "origin": "paul",
+      "path": "ai-philosophy/07-ai-helps-us-go-faster-we-can-actually-go-slower.md",
+      "date": "2026-12-25",
+      "patterns": [],
+      "terms": [],
+      "summary": "Honestly, I’ve taken on more projects since I started using AI. That’s why I said we CAN go slower.",
+      "legacy_paths": []
+    },
+    {
       "number": 1,
       "title": "What Am I Supposed to Do with This Dashboard?",
       "path": "pro-tips/01-dashboard.md",
@@ -261,16 +277,6 @@
     }
   ],
   "planned_articles": [
-    {
-      "id": "AP-07",
-      "number": 7,
-      "category": "ai-philosophy",
-      "title": "AI Helps Us Go Faster. We Can Actually Go Slower.",
-      "theme": "Purpose",
-      "season": 1,
-      "status": "Planned",
-      "origin": "paul"
-    },
     {
       "id": "AP-08",
       "number": 8,
@@ -470,6 +476,15 @@
       "season": 3,
       "status": "Planned",
       "origin": "editorial-suggestion"
+    },
+    {
+      "category": "pro-tips",
+      "id": "PT-05",
+      "number": 5,
+      "title": "Match the Model to the Mission",
+      "status": "Planned",
+      "origin": "paul",
+      "theme": "Model selection"
     }
   ],
   "skills": [],
@@ -746,6 +761,18 @@
   ],
   "planned_basics": [],
   "backlog": [
+    {
+      "title": "AI Is an Amplifier of the Human Heart",
+      "category": "ai-philosophy",
+      "origin": "paul",
+      "source": "AP-07"
+    },
+    {
+      "title": "AI Can Feed You, but It Cannot Digest for You",
+      "category": "ai-philosophy",
+      "origin": "paul",
+      "source": "AP-07"
+    },
     {
       "category": "ai-philosophy",
       "title": "Will AI Widen the Agency Gap?",

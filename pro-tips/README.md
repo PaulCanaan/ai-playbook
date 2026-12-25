@@ -19,3 +19,5 @@ Pick something you’re trying to do. Some of these tips come from specific tool
 ### [04 · What Am I Delegating When I Delegate to AI?](04-delegating-to-ai.md)
 
 **ChatGPT Dot** · Give your Dot a job, a way to check it and a place to stop.
+
+[On the roadmap · PT-05 · Match the Model to the Mission](../EDITORIAL-ROADMAP.md)

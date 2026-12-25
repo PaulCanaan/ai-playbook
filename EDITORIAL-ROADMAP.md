@@ -10,7 +10,7 @@ In AP-06, “work on you” refers to the Holy Spirit’s work of sanctification
 
 AI Philosophy is where I want to spend the most time on that question. Some of these titles take a position. Others describe experiments I’d like to try. The questions below are starting points for drafts.
 
-**Next up · AP-07 · AI Helps Us Go Faster. We Can Actually Go Slower.**
+**Next up · AP-08 · HR Skills Might Matter More in the Age of AI**
 
 The first eight essays follow Paul’s hot takes in the order he shared them. The remaining fourteen are editorial suggestions to consider afterward.
 
@@ -18,7 +18,7 @@ The first eight essays follow Paul’s hot takes in the order he shared them. Th
 
 | Category | Published | Next | Editorial focus |
 | --- | --- | --- | --- |
-| [AI Philosophy](ai-philosophy/README.md) | AP-01–06 | AP-07 | Essays, personal experience and arguments worth challenging |
+| [AI Philosophy](ai-philosophy/README.md) | AP-01–07 | AP-08 | Essays, personal experience and arguments worth challenging |
 | [The Basics](basics/README.md) | TB-01–14 | TB-15 | Explain a term when it helps someone follow a conversation |
 | [Pro Tips](pro-tips/README.md) | PT-01–04 | PT-05 | Try a task in a specific tool and show how to check the result |
 
@@ -32,11 +32,9 @@ Each category starts at 01. The prefix keeps references clear across categories.
 
 I’d recommend asking AI to help you find a counselor. I wouldn’t recommend asking it to be your counselor.
 
-### AP-07 · AI Helps Us Go Faster. We Can Actually Go Slower.
+**Published · [AP-07 · AI Helps Us Go Faster. We Can Actually Go Slower.](ai-philosophy/07-ai-helps-us-go-faster-we-can-actually-go-slower.md)**
 
-If AI gives me an hour back, why am I so quick to hand it another assignment?
-
-Follow a saved hour into the rest of the day. Leave room to read a book, go for a walk or spend time with family. Resist the temptation to justify the walk by how much more productive it might make me tomorrow. What if the walk was what I wanted time for in the first place?
+Honestly, I’ve taken on more projects since I started using AI. That’s why I said we CAN go slower.
 
 ### AP-08 · HR Skills Might Matter More in the Age of AI
 
@@ -80,7 +78,15 @@ Follow one hard-earned tip from an experiment into somebody else’s hands. Star
 
 ## More hot takes from Paul · Working titles
 
-Consider these before the suggested essays. They have no assigned slots yet. Keep all three separate from AP-06.
+Consider these before the suggested essays. They have no assigned slots yet. The first two grew out of [AP-07](ai-philosophy/07-ai-helps-us-go-faster-we-can-actually-go-slower.md).
+
+**AI Is an Amplifier of the Human Heart**
+
+Paul was already prone to overwork. What happened to that ambition once he could act on more of his ideas? Explore how the same tool can magnify both a gift and a temptation. Where AP-11 asks what habits a tool creates over time, this essay asks what was already there.
+
+**AI Can Feed You, but It Cannot Digest for You**
+
+What happens between encountering an idea and being able to use it? Choose one idea that took several readings, a conversation or a failed experiment to understand. Follow the time it took to make it your own. Save the question of what counts as reading a book for *Borrowed Knowledge Is Not True Knowledge*.
 
 **Will AI Widen the Agency Gap?**
 
@@ -153,6 +159,12 @@ Take one passage through two approaches. Record your observations before consult
 ### AP-27 · Artificial Intelligence and the Image of God
 
 Begin with Genesis 1:26–28. What does the text ask human beings to do? Explore embodiment, relationship and vocation before deciding how much weight a definition of humanity can place on intellectual performance.
+
+## Pro Tips · Next experiment
+
+### PT-05 · Match the Model to the Mission
+
+Try Paul’s rule of thumb from [AP-07](ai-philosophy/07-ai-helps-us-go-faster-we-can-actually-go-slower.md). Use a frontier model for an ambitious project and try a more affordable model for repetitive everyday work. Compare the same sample task on both. Include retries and time spent correcting mistakes in the cost. Where does the cheaper option work just as well, and where would you gladly pay more?
 
 ## Questions to take into a draft
 
