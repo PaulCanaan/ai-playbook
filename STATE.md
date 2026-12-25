@@ -30,7 +30,9 @@ practical.*
 ## Next candidates
 
 - [Editorial roadmap](EDITORIAL-ROADMAP.md) reserves AP-06 through AP-27.
-  Start with AP-06, Whose Writing Is It Anyway? TB-15 and PT-05 remain open.
+  Start with AP-06, Let AI Work for You, Not Work on You. Paul’s eight
+  takes come first in his order (AP-06–13). Editorial suggestions begin
+  with AP-14, Whose Writing Is It Anyway? TB-15 and PT-05 remain open.
   Four earlier outlines remain in the catalog backlog without new IDs.
 - The 2026-11-21 skills batch (twenty-one compact stories, one per skill
   the owner and agent built together) is queued in the story log, but it
@@ -39,10 +41,9 @@ practical.*
 
 ## Session log
 
-- **2026-12-25** — Eight ideas from Paul sharpen AP-13, AP-15 and AP-21
-  and add AP-23–27. Treat adoption timelines, lab budgets and the 2027
-  outlook as observations, research questions or predictions. Confirm
-  proposed illustrations and experiments before claiming lived results.
+- **2026-12-25** — Prioritized Paul’s eight takes in the unpublished queue.
+  AP-10 treats July and September 2026 as observations about wider use.
+  Keep the lab budget hypothesis and 2027 forecast distinct from results.
 
 - **2026-12-25** — Paul requested independent numbering from 01. Migrated
   the catalog, canonical filenames, templates, navigation and references.
