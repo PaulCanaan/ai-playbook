@@ -246,154 +246,221 @@
       "id": "AP-06",
       "number": 6,
       "category": "ai-philosophy",
-      "title": "Whose Writing Is It Anyway?",
-      "theme": "Authorship",
+      "title": "Let AI Work for You, Not Work on You",
+      "theme": "Agency",
       "season": 1,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "paul"
     },
     {
       "id": "AP-07",
       "number": 7,
       "category": "ai-philosophy",
-      "title": "Your AI Should Be Replaceable",
-      "theme": "Ownership",
+      "title": "AI Helps Us Go Faster. We Can Actually Go Slower.",
+      "theme": "Purpose",
       "season": 1,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "paul"
     },
     {
       "id": "AP-08",
       "number": 8,
       "category": "ai-philosophy",
-      "title": "The Human-in-the-Loop Paradox",
-      "theme": "Authority",
+      "title": "HR Skills Might Matter More in the Age of AI",
+      "theme": "People and work",
       "season": 1,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "paul"
     },
     {
       "id": "AP-09",
       "number": 9,
       "category": "ai-philosophy",
-      "title": "Create First, Learn Along the Way",
-      "theme": "Learning",
+      "title": "The Harness Matters More Than the Model",
+      "theme": "Tool design",
       "season": 1,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "paul"
     },
     {
       "id": "AP-10",
       "number": 10,
       "category": "ai-philosophy",
-      "title": "The Illusion of Competence",
-      "theme": "Mastery",
+      "title": "Why I Think Personal Agents Will Be Everyday AI",
+      "theme": "Adoption",
       "season": 1,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "paul"
     },
     {
       "id": "AP-11",
       "number": 11,
       "category": "ai-philosophy",
-      "title": "I Don’t Want AI to Agree with Me",
-      "theme": "Truth",
+      "title": "What Is AI Forming Us Into?",
+      "theme": "Formation",
       "season": 1,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "paul"
     },
     {
       "id": "AP-12",
       "number": 12,
       "category": "ai-philosophy",
-      "title": "You Probably Don’t Need Another AI Agent",
-      "theme": "Automation",
+      "title": "Who Actually Needs an ADE?",
+      "theme": "Access and cost",
       "season": 1,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "paul"
     },
     {
       "id": "AP-13",
       "number": 13,
       "category": "ai-philosophy",
-      "title": "What Am I Saving Time For?",
-      "theme": "Purpose",
+      "title": "Why I’d Rather Share the Tip Than Spend the Tokens Twice",
+      "theme": "Stewardship",
       "season": 1,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "paul"
     },
     {
       "id": "AP-14",
       "number": 14,
       "category": "ai-philosophy",
-      "title": "In Defense of Cognitive Friction",
-      "theme": "Formation",
+      "title": "Whose Writing Is It Anyway?",
+      "theme": "Authorship",
       "season": 2,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "editorial-suggestion"
     },
     {
       "id": "AP-15",
       "number": 15,
       "category": "ai-philosophy",
-      "title": "Will Everyone Become a Manager?",
-      "theme": "Work",
+      "title": "Your AI Should Be Replaceable",
+      "theme": "Ownership",
       "season": 2,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "editorial-suggestion"
     },
     {
       "id": "AP-16",
       "number": 16,
       "category": "ai-philosophy",
-      "title": "GitHub Is Becoming Something Much Bigger Than a Place for Code",
-      "theme": "Knowledge",
+      "title": "The Human-in-the-Loop Paradox",
+      "theme": "Authority",
       "season": 2,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "editorial-suggestion"
     },
     {
       "id": "AP-17",
       "number": 17,
       "category": "ai-philosophy",
-      "title": "A Second Brain Shouldn’t Become My First Brain",
-      "theme": "Understanding",
+      "title": "Create First, Learn Along the Way",
+      "theme": "Learning",
       "season": 2,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "editorial-suggestion"
     },
     {
       "id": "AP-18",
       "number": 18,
       "category": "ai-philosophy",
-      "title": "How Autonomous Should AI Be?",
-      "theme": "Boundaries",
+      "title": "The Illusion of Competence",
+      "theme": "Mastery",
       "season": 2,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "editorial-suggestion"
     },
     {
       "id": "AP-19",
       "number": 19,
       "category": "ai-philosophy",
-      "title": "Intelligence Is Becoming Abundant. What’s Becoming Scarce?",
-      "theme": "Value",
+      "title": "I Don’t Want AI to Agree with Me",
+      "theme": "Truth",
       "season": 2,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "editorial-suggestion"
     },
     {
       "id": "AP-20",
       "number": 20,
       "category": "ai-philosophy",
-      "title": "Can AI Make Me a Better Bible Scholar?",
-      "theme": "Scholarship",
+      "title": "You Probably Don’t Need Another AI Agent",
+      "theme": "Automation",
       "season": 2,
-      "status": "Planned"
+      "status": "Planned",
+      "origin": "editorial-suggestion"
     },
     {
       "id": "AP-21",
       "number": 21,
       "category": "ai-philosophy",
-      "title": "What Is AI Forming Us Into?",
-      "theme": "Habits",
-      "season": 2,
-      "status": "Planned"
+      "title": "In Defense of Cognitive Friction",
+      "theme": "Formation",
+      "season": 3,
+      "status": "Planned",
+      "origin": "editorial-suggestion"
     },
     {
       "id": "AP-22",
       "number": 22,
       "category": "ai-philosophy",
+      "title": "GitHub Is Becoming Something Much Bigger Than a Place for Code",
+      "theme": "Knowledge",
+      "season": 3,
+      "status": "Planned",
+      "origin": "editorial-suggestion"
+    },
+    {
+      "id": "AP-23",
+      "number": 23,
+      "category": "ai-philosophy",
+      "title": "A Second Brain Shouldn’t Become My First Brain",
+      "theme": "Understanding",
+      "season": 3,
+      "status": "Planned",
+      "origin": "editorial-suggestion"
+    },
+    {
+      "id": "AP-24",
+      "number": 24,
+      "category": "ai-philosophy",
+      "title": "How Autonomous Should AI Be?",
+      "theme": "Boundaries",
+      "season": 3,
+      "status": "Planned",
+      "origin": "editorial-suggestion"
+    },
+    {
+      "id": "AP-25",
+      "number": 25,
+      "category": "ai-philosophy",
+      "title": "Intelligence Is Becoming Abundant. What’s Becoming Scarce?",
+      "theme": "Value",
+      "season": 3,
+      "status": "Planned",
+      "origin": "editorial-suggestion"
+    },
+    {
+      "id": "AP-26",
+      "number": 26,
+      "category": "ai-philosophy",
+      "title": "Can AI Make Me a Better Bible Scholar?",
+      "theme": "Scholarship",
+      "season": 3,
+      "status": "Planned",
+      "origin": "editorial-suggestion"
+    },
+    {
+      "id": "AP-27",
+      "number": 27,
+      "category": "ai-philosophy",
       "title": "Artificial Intelligence and the Image of God",
       "theme": "Theological anthropology",
-      "season": 2,
-      "status": "Planned"
+      "season": 3,
+      "status": "Planned",
+      "origin": "editorial-suggestion"
     }
   ],
   "skills": [],
