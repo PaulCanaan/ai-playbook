@@ -341,7 +341,8 @@
       "title": "What Is an Embedding?",
       "path": "basics/what-is-an-embedding.md",
       "stage": 4,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "Can an embedding help find an idea I worded differently?"
     },
     {
       "slug": "what-is-ai-infrastructure",

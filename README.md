@@ -31,7 +31,7 @@ If you come across an unfamiliar word, there’s a [glossary](glossary.md) and a
 - [How can AI answer from my notes with RAG?](basics/what-is-rag.md)
 - [How do I see what changed on GitHub?](basics/what-is-github.md)
 - [What makes an Obsidian vault useful?](basics/what-is-obsidian.md)
-- [What Is an Embedding?](basics/what-is-an-embedding.md)
+- [Can an embedding help find an idea I worded differently?](basics/what-is-an-embedding.md)
 - [What Is AI Infrastructure?](basics/what-is-ai-infrastructure.md)
 - [What Is Inference?](basics/what-is-inference.md)
 - [What Is an IDE?](basics/what-is-an-ide.md)

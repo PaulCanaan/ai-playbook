@@ -13,7 +13,7 @@ Look up a question whenever it comes up. Each article starts with a short answer
 ## How can it find my notes?
 
 - [How can AI answer from my notes with RAG?](what-is-rag.md)
-- [What Is an Embedding?](what-is-an-embedding.md)
+- [Can an embedding help find an idea I worded differently?](what-is-an-embedding.md)
 - [What makes an Obsidian vault useful?](what-is-obsidian.md)
 
 ## How do I read this project or connect an app?
