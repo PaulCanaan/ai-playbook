@@ -11,30 +11,14 @@ terms: []
 
 # Article NNN — Article Title
 
-## The story
+<!-- Remove this comment when drafting. The metadata above is required.
+The body is free prose. Choose a title someone might actually ask about.
 
-What I did, in order, honestly — including what failed.
+An essay might follow an unresolved question. A story can linger over the
+moment a plan changed. A tip may need only an example and a way to check it.
+These are alternatives, never required sections.
 
-## In plain words
-
-The two to four new terms this article needs, defined simply. Add each one
-to glossary.md in the same commit.
-
-- **Term** — one or two plain sentences.
-
-## How it works
-
-The breakdown: the parts, and how they connect.
-
-## Try it yourself
-
-The smallest version a reader can copy this week, as numbered steps.
-
-## What it proved
-
-The pattern or patterns this article adds to patterns.md, in short form,
-linked there.
-
----
-
-*Next in this series: Article NNN — Title (link when it exists).*
+Check first-person claims against the source. Keep the author's corrections
+and private details separate. A sample instruction is a suggestion unless
+the source records the exact words. Link a related article or pattern where
+it helps. Keep the original date and permanent number when revising. -->

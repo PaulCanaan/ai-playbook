@@ -10,72 +10,16 @@ related: [what-is-a-cli, what-is-an-api]
 
 # What Is GitHub?
 
-## In one sentence
+**GitHub** is a place where people can work on a collection of files together and review changes recorded with Git. You’re reading one of those collections, called a *repository*.
 
-GitHub is a website where files — especially text and code — are stored
-with a complete, permanent history of every change, so people and AI
-agents can work on them together without ever truly breaking anything.
+This Playbook has a history. You can [browse its recorded changes](https://github.com/PaulCanaan/ai-playbook/commits/main/) and open one to compare the earlier wording with the revision. Each saved set of changes is a *commit*.
 
-## In plain words
+If you’ve ever had someone edit your writing, you know how helpful it is to see what they took out.
 
-Underneath GitHub sits **Git**, a tool programmers use to track versions
-of files: every change is saved as a [commit](../glossary.md) with a note
-saying what changed, and the whole history can be revisited, compared, or
-restored. GitHub takes Git and gives it a home on the internet, with a
-friendly face: web pages for browsing the files and their history,
-discussing changes, and proposing new ones.
+A *branch* lets someone work on a revision separately. A *pull request* brings the proposed edits together for review. Merging brings those edits into the destination branch.
 
-Three pieces of vocabulary carry most of it:
+For a real example, [here’s the editorial audit](https://github.com/PaulCanaan/ai-playbook/pull/21) that preceded this rewrite. Look at the files that changed. How many of the actual essays did that proposal edit?
 
-- **Repository** — one project: a folder of files plus its entire history.
-  This playbook is a repository.
-- **Branch** — a parallel copy of the project where changes can be drafted
-  safely, without touching the official version (called **main**).
-- **Pull request (PR)** — a proposal: "here is what I changed on my branch,
-  and why — please review and merge it into main." Merging a PR makes the
-  change official.
+One caution about history. Removing a sentence from today’s version can leave it in an earlier one. I keep personal notes out of this public Playbook.
 
-That draft → propose → review → merge rhythm is why GitHub suits agent
-work so well: an agent can do real work in the open, and a human can see
-every line before it lands.
-
-## A tiny example
-
-This playbook's own history is the example. Its first articles arrived as
-direct commits. Then its owner began an experiment: changes now arrive as
-pull requests — one proposed the repository's scope rule, one its
-knowledge base, one its basics articles — each readable, each reversible,
-each merged only after checks passed. You can open any repository and read
-its story in its commits and pull requests; nothing is hidden.
-
-## Why it matters in this playbook
-
-GitHub is the filing cabinet underneath the whole architecture in
-[Article 001](../articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md):
-the Personal Context OS is a repository, the project tracker is a
-repository, this playbook is a repository. Files you own, in plain text,
-with history — [Pattern 1](../patterns.md) made practical.
-
-It is also where your agent will increasingly *work*: through GitHub's
-[API](what-is-an-api.md) and [MCP](what-is-mcp.md) server, an agent can
-read repositories, propose changes as pull requests, and — where the owner
-allows it — merge them, all without ever holding your password.
-
-## Common confusions
-
-- **Git is not GitHub.** Git is the version-tracking tool (it works fully
-  offline, on your own machine). GitHub is one — the largest — of the
-  websites that host Git repositories and add collaboration around them.
-- **A repository is not just backup.** Backup saves copies; GitHub keeps
-  the *story* — who changed what, when, and why — and lets many hands,
-  human and AI, change things in parallel without colliding.
-- **Public is a choice, not the default fate.** Repositories can be
-  private. This playbook is private while it grows, and written to be
-  shareable later — see its Scope rule.
-
-## Go deeper
-
-- [What is a CLI?](what-is-a-cli.md) — Git is often driven from the
-  command line.
-- [What is MCP?](what-is-mcp.md) — how agents connect to GitHub without
-  passwords.
+[More questions](README.md) · [AI Playbook](../README.md)

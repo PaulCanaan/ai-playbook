@@ -1,4 +1,6 @@
-# Resources — the library
+# Optional reading for builders
+
+If you want to study how AI systems work or build one yourself, start here. For a first experiment with an assistant, try [planning dinner](../learning-path.md).
 
 The playbook's knowledge base: external repositories, books, and courses
 that serve the same purpose — helping people use AI for their own projects.
@@ -72,6 +74,4 @@ Paul seeded this list on 2026-10-30; his agent added four more the same day
 
 ---
 
-*Following these in order? The [learning path](../learning-path.md) arranges
-them into stages, with a practice step and a "ready to move on" check for
-each.*
+[Try a short experiment](../learning-path.md) · [Browse concepts by question](../basics/README.md)

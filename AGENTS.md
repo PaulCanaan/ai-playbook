@@ -13,10 +13,30 @@ first.
 
 ## What this repository is
 
-A running record of one person's AI journey, written to help other people use
-AI for their own projects: experience first, in plain language, top-down.
-Articles are the journey; patterns.md holds the distilled principles;
-glossary.md defines every term; skills/ will hold publishable skills.
+Paul writes about AI philosophy, what he has personally tried, and practical
+tips a reader can use. Assume a curious person with work of their own and
+no interest in learning software development. Technical references are optional.
+
+## Editorial judgment
+
+- Read the author's source before drafting. Preserve the observation, decision,
+  reason and consequence where recorded. A remembered preference, an inference
+  and a recommendation are different things. Mark examples as examples.
+- Notice how Paul thinks in *Forming a Reading Culture*, *God with Us* and
+  *Planted*. He notices an ordinary detail, follows a question and makes
+  room for a deeper idea. Sometimes the question remains open. Keep his
+  curiosity and specificity. Leave unrelated theology and imagery alone.
+- A personal essay, a short tip and a story about a mistake can take different
+  shapes. Write in the first person when the experience is Paul's. Never
+  invent dialogue, feelings, biographical details, results or motives. Ask
+  about a consequential gap or leave it out. Preserve uncertainty.
+- Use a precise term when it helps the reader see something. Explain it in
+  context. Link out for setup, commands and platform details. A reader should
+  be able to take the idea with them if the product disappears.
+- Before publishing, read the prose aloud. Cut stock openings, labeled bullet
+  narratives, repeated slogans and conclusions that retell the entire piece.
+  Compare neighboring essays for repeated structure. A pattern needs evidence
+  and can be provisional. An article may have an empty patterns or terms list.
 
 ## Scope — what belongs here, and what stays out
 
@@ -83,7 +103,7 @@ reuse (set by Paul, 2026-10-30):
 2. Every internal link resolves to a real file.
 3. Every article has complete front matter.
 4. Every term an article lists in its front matter exists in glossary.md.
-5. Every pattern an article claims is recorded in patterns.md, linked back.
+5. Declared patterns link back to the article in patterns.md and vice versa.
 6. STATE.md reflects the new state of the repository.
 7. Resource entries in resources/README.md and index.json agree.
 

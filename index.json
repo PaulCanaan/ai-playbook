@@ -1,63 +1,54 @@
 {
   "name": "ai-playbook",
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "series": [
     {
       "number": 1,
       "title": "The Personal Agent",
       "folder": "articles/series-1-the-personal-agent",
-      "description": "Onboarding a personal AI agent and building the system around it: memory, project tracking, rooms, and guardrails."
+      "description": "What I want an assistant to know about me, and who gets to decide."
     },
     {
       "number": 2,
       "title": "Your Agent, Your Project Manager",
       "folder": "articles/series-2-your-agent-your-project-manager",
-      "description": "The orchestrator discipline: routing work, project rooms, tracked goals, weekly reviews, gates, and agent handoffs."
+      "description": "What happened when I started asking AI to help me plan my week, host people and follow through on my work."
     },
     {
       "number": 3,
       "title": "AI for Ministry Operations",
       "folder": "articles/series-3-ai-for-ministry-operations",
-      "description": "Building operations systems for churches, including Obsidian as a ministry knowledge base — written for other churches to copy."
+      "description": "How might AI help us pay closer attention to the people we serve? Essays to come."
     },
     {
       "number": 4,
       "title": "Learning by Building",
       "folder": "articles/series-4-learning-by-building",
-      "description": "Setting up environments and learning by practicing: building real websites and applications."
+      "description": "What I’m learning about creativity by making things with AI. Essays to come."
     }
   ],
   "articles": [
     {
       "number": 1,
-      "title": "Onboarding a Personal Agent",
+      "title": "Getting to Know My Personal AI Assistant",
       "series": 1,
       "path": "articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md",
       "date": "2026-10-30",
       "status": "Living",
       "patterns": [
         1,
-        2,
-        3,
-        4,
-        5,
-        6
+        3
       ],
       "terms": [
-        "ai-agent",
         "personal-agent",
-        "github",
-        "repository",
-        "commit",
         "context",
-        "side-chat",
-        "orchestrator"
+        "side-chat"
       ]
     },
     {
       "number": 2,
-      "title": "Giving the Agent a Memory It Can Keep",
+      "title": "How Much Do I Want AI to Remember?",
       "series": 1,
       "path": "articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md",
       "date": "2026-12-22",
@@ -68,121 +59,103 @@
         5
       ],
       "terms": [
-        "personal-context-os",
-        "durable-context",
-        "context-pack",
-        "markdown"
+        "context",
+        "durable-context"
       ]
     },
     {
       "number": 7,
-      "title": "Onboarding Someone Else",
+      "title": "Whose AI Assistant Are We Setting Up?",
       "series": 1,
       "path": "articles/series-1-the-personal-agent/007-onboarding-someone-else.md",
       "date": "2026-11-03",
       "status": "Living",
       "patterns": [
         1,
-        4,
-        5
+        4
       ],
       "terms": [
         "personal-agent",
-        "personal-context-os",
-        "coding-agent",
-        "skill",
         "context",
-        "commit"
+        "skill"
       ]
     },
     {
       "number": 8,
-      "title": "From Records to Workboards",
+      "title": "What Am I Supposed to Do with This Dashboard?",
       "series": 2,
       "path": "articles/series-2-your-agent-your-project-manager/008-from-records-to-workboards.md",
       "date": "2026-11-17",
       "status": "Living",
       "patterns": [
-        1,
         5
       ],
       "terms": [
-        "workboard",
         "dashboard",
-        "kanban"
+        "workboard"
       ]
     },
     {
       "number": 9,
-      "title": "The Overview That Maintains Itself",
+      "title": "When Does Your Week Start?",
       "series": 2,
       "path": "articles/series-2-your-agent-your-project-manager/009-the-overview-that-maintains-itself.md",
       "date": "2026-11-24",
       "status": "Living",
       "patterns": [
         1,
-        5,
         6
       ],
       "terms": [
-        "space",
-        "refresh-rhythm",
-        "rolling-window"
+        "rolling-window",
+        "refresh-rhythm"
       ]
     },
     {
       "number": 10,
-      "title": "Planning Events, Learning Preferences",
+      "title": "What If We Skip Part of the Plan?",
       "series": 2,
       "path": "articles/series-2-your-agent-your-project-manager/010-planning-events-learning-preferences.md",
       "date": "2026-11-24",
       "status": "Living",
       "patterns": [
-        1,
-        4,
-        5
+        4
       ],
       "terms": [
         "debrief",
-        "standing-rule",
-        "boundary"
+        "standing-rule"
       ]
     },
     {
       "number": 11,
-      "title": "How We Build an App on Muse Spaces",
+      "title": "The App Was Empty",
       "series": 2,
       "path": "articles/series-2-your-agent-your-project-manager/011-how-we-build-an-app-on-muse-spaces.md",
       "date": "2026-11-24",
       "status": "Living",
       "patterns": [
-        1,
-        5,
         6
       ],
       "terms": [
-        "read-back",
         "silent-failure",
-        "operations-loop"
+        "read-back"
       ]
     },
     {
       "number": 12,
-      "title": "How to Use a Dot as Your Chief of Staff",
+      "title": "What Am I Delegating When I Delegate to AI?",
       "series": 2,
       "path": "articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md",
       "date": "2026-12-16",
       "status": "Living",
       "patterns": [
-        1,
         4,
-        5,
         6
       ],
       "terms": [
+        "dot",
         "personal-agent",
-        "standing-rule",
-        "read-back"
+        "standing-rule"
       ]
     }
   ],
@@ -288,98 +261,112 @@
       "title": "What Is an LLM?",
       "path": "basics/what-is-an-llm.md",
       "stage": 1,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "Why does a language model sound so sure?"
     },
     {
       "slug": "what-is-a-token",
       "title": "What Is a Token?",
       "path": "basics/what-is-a-token.md",
       "stage": 1,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "Why count tokens when we already have words?"
     },
     {
       "slug": "what-is-a-context-window",
       "title": "What Is a Context Window?",
       "path": "basics/what-is-a-context-window.md",
       "stage": 1,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "Why did it forget the beginning of our conversation?"
     },
     {
       "slug": "what-is-a-cli",
       "title": "What Is a CLI?",
       "path": "basics/what-is-a-cli.md",
       "stage": 1,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "What’s a CLI, and do I need one?"
     },
     {
       "slug": "what-is-an-api",
       "title": "What Is an API?",
       "path": "basics/what-is-an-api.md",
       "stage": 1,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "How does an assistant read a calendar through an API?"
     },
     {
       "slug": "what-is-mcp",
       "title": "What Is MCP?",
       "path": "basics/what-is-mcp.md",
       "stage": 1,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "What does an MCP connection let AI do?"
     },
     {
       "slug": "what-is-an-agent-loop",
       "title": "What Is an Agent Loop?",
       "path": "basics/what-is-an-agent-loop.md",
       "stage": 2,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "How does an agent decide what to do next?"
     },
     {
       "slug": "what-is-rag",
       "title": "What Is RAG?",
       "path": "basics/what-is-rag.md",
       "stage": 4,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "How can AI answer from my notes with RAG?"
     },
     {
       "slug": "what-is-github",
       "title": "What Is GitHub?",
       "path": "basics/what-is-github.md",
       "stage": 1,
-      "track": "tools"
+      "track": "tools",
+      "question": "How do I see what changed on GitHub?"
     },
     {
       "slug": "what-is-obsidian",
       "title": "What Is Obsidian?",
       "path": "basics/what-is-obsidian.md",
       "stage": 4,
-      "track": "tools"
+      "track": "tools",
+      "question": "What makes an Obsidian vault useful?"
     },
     {
       "slug": "what-is-an-embedding",
       "title": "What Is an Embedding?",
       "path": "basics/what-is-an-embedding.md",
       "stage": 4,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "Can an embedding help find an idea I worded differently?"
     },
     {
       "slug": "what-is-ai-infrastructure",
       "title": "What Is AI Infrastructure?",
       "path": "basics/what-is-ai-infrastructure.md",
       "stage": 4,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "Where does the work happen when I use AI?"
     },
     {
       "slug": "what-is-inference",
       "title": "What Is Inference?",
       "path": "basics/what-is-inference.md",
       "stage": 4,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "What does inference mean while I wait for an answer?"
     },
     {
       "slug": "what-is-an-ide",
       "title": "What Is an IDE?",
       "path": "basics/what-is-an-ide.md",
       "stage": 3,
-      "track": "tools"
+      "track": "tools",
+      "question": "What’s an IDE, and who needs one?"
     }
   ],
   "planned_basics": []

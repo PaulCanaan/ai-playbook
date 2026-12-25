@@ -1,71 +1,34 @@
 ---
 entry: 9
-title: "The Overview That Maintains Itself"
+title: "When Does Your Week Start?"
 series: 2
 series_title: "Your Agent, Your Project Manager"
 date: 2026-11-24
 status: Living
-patterns: [1, 5, 6]
-terms: [space, refresh-rhythm, rolling-window]
+patterns: [1, 6]
+terms: [rolling-window, refresh-rhythm]
 ---
 
-# Article 009 — The Overview That Maintains Itself
+# Article 009 — When Does Your Week Start?
 
-## The story
+Monday? Sunday?
 
-- **The first build copied the calendar.** My first weekly overview was a page that listed the week's events, copied straight from the calendar. It looked right and read wrong: the titles were the calendar's shorthand, not what the events actually were — a bare name where a meeting with a person should have been, a code where a plan should have been. A surface that needs decoding is a surface you stop trusting.
-- **Three corrections in one day.** I rebuilt it three times in a single day, each time from a correction I gave the agent:
-  1. Stop copying raw titles — write what each event actually is and who it is with, resolved from the organizer, the attendees, and the description.
-  2. Every entry taps through to its source — the calendar event, the task — so a question about any line has its answer one tap away.
-  3. The fixed Monday-to-Sunday week became a rolling seven-day window, today first. A week that starts on Monday is a calendar's idea; a week that starts today is a person's.
-- **The corrections went into the instructions, not just the page.** Each fix was written into the space's daily refresh job — the standing instructions that rebuild the overview every morning. The next morning's rebuild obeyed the new rules on its own, without anyone re-asking. The page I look at is a render; the system is the job that renders it.
-- **The same shape, elsewhere.** The same week, two other spaces showed the same pattern: one kept personal records from a test run and made them part of the surface; another was fed by a daily sweep the owner checks on his own rhythm. Different jobs, same architecture — a data source, a refresh rhythm, and quality rules the owner teaches it.
+For the weekly overview I asked AI to make me, my answer is today.
 
-## In plain words
+If it’s Thursday and I’m trying to figure out what I have coming up in the next seven days, I’d like to see next Wednesday. The first half of this week is already behind me. I still use a calendar, of course. But if I’m asking for an overview, what am I hoping to see that I can’t already see on my calendar?
 
-- **Space** — a small web surface built for one job, fed by the records you already keep and rebuilt on a schedule, so it stays current without anyone opening it and editing it by hand.
-- **Refresh rhythm** — the schedule on which a living surface rebuilds itself from its sources: every morning, every hour, or after every change. The rhythm is part of the system, not an afterthought.
-- **Rolling window** — a view that always starts today and looks forward a fixed number of days, instead of a fixed calendar week. Today first; the past drops off on its own.
+It took me three revisions in one day to work that out.
 
-Every term also lives in the [glossary](../../glossary.md).
+**I wanted to know what I was doing.** I use shorthand when I put things on my calendar. Sometimes a person’s name is enough. By the time I’m reading through a whole week of appointments, I’d appreciate a little help remembering what we’re meeting about. I asked my assistant to look at the organizer, the people invited and the description.
 
-## How it works
+**I wanted to be able to check.** Suppose the description doesn’t say why we’re meeting. I’d rather see the original invitation than have my assistant fill in the blank for me. I asked for a link back to each event or task.
 
-The shape is: source → rules → rhythm.
+**I wanted to see a week ahead.** That’s how I ended up with seven days beginning today.
 
-```text
-The records you already keep (calendar, tasks)
-│
-├── quality rules — what each entry says, and what it links to
-├── a refresh rhythm — the job that rebuilds the surface
-└── the surface — a render, never the truth itself
-```
+The part of this experiment I’d encourage you to try happened the following morning. I opened the new overview to see if I’d have to make the same corrections all over again.
 
-A correction has two possible homes: the current render, or the standing instructions. A fix applied to the render lasts until the next rebuild. A fix applied to the instructions lasts until the rule changes. That is the whole difference between a page and a system — and it is why the three corrections stuck: each one changed what the job does every morning, not what the page said that afternoon.
+I didn’t. We’d changed the instructions my assistant used to put the page together each morning. That gave me a way to tell whether I’d taught it anything beyond how to fix yesterday’s page.
 
-Why the rolling window matters: a fixed week shows you days that are already gone and hides the days just past its edge. A rolling window always answers the only question an overview exists to answer — what is coming, starting now.
+If you find yourself making the same edit every week, ask where the instructions for next week live. Read them. Change one line. Then wait for next week.
 
-## Try it yourself
-
-Give one surface a refresh rhythm this week, the smallest version:
-
-1. **Pick one surface you already check.** A weekly overview, a list, a board — something you open to orient yourself.
-2. **Write down its one quality rule.** The thing you keep fixing by hand: the titles, the missing links, the stale dates. One rule, in one sentence.
-3. **Put the rule in the instructions, not the page.** Whatever rebuilds the surface — a scheduled job, a template, a checklist — the rule lives there, so the next rebuild obeys it without being asked.
-4. **Give every entry a way back to its source.** A link, a reference, a name — one tap from the line to the thing it describes. If a line cannot point at its source, it does not belong on the surface.
-5. **Start the window today.** However many days the surface covers, let the first day be today. Yesterday's entries should leave on their own; you should never have to clear them.
-6. **Correct it once more tomorrow, in the same place.** The second correction proves the loop works: the surface improves because the instructions improve.
-
-## What it proved
-
-Three patterns from [patterns.md](../../patterns.md):
-
-- **Pattern 1 — Context is infrastructure you own.** The corrections survived because they live in the refresh job's instructions — files the owner controls — not in a page inside one app. A rule stored as text can be read, changed, and moved; a rule stored as a rendered page cannot.
-- **Pattern 5 — Minimum viable complexity.** The overview got better by getting three rules, not three features. No new panels, no new data — just clearer entries, a link each, and a window that starts today. A surface earns trust by being exactly as complicated as its job.
-- **Pattern 6 — Verify live facts before building on them.** The overview rebuilds from live reads every morning and every entry points at its live source. It never trusts yesterday's copy of the calendar, because yesterday's copy is how a surface starts lying quietly.
-
-And one thing that is not a pattern yet, only an observation: a surface you have to check is a report; a surface you can stop checking is a system. The difference is not the design. It is whether the corrections have somewhere permanent to live.
-
----
-
-*Next in this series: [Article 010 — Planning Events, Learning Preferences](010-planning-events-learning-preferences.md).*
+[When is a preference worth keeping?](010-planning-events-learning-preferences.md)

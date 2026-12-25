@@ -4,7 +4,7 @@ This is the shelf where **skills** will be published.
 
 A **skill** is a reusable, step-by-step capability: a packaged set of
 instructions (and sometimes scripts) that teaches an AI agent how to do one
-job well — the same way, every time, for anyone who uses it. Where an
+job well — with instructions another person can inspect and adapt. Where an
 article in this playbook tells the story of a lesson, a skill is the lesson
 turned into a tool.
 
@@ -22,8 +22,6 @@ skills/
 
 ## The publishing rule
 
-A skill is published here only after it has worked in a real project — the
-same standard this playbook applies to everything: experience first, then
-sharing.
+A skill is published here only after it has worked in a real project — mark it experimental until it has worked in a second setting.
 
 *No skills are published yet. The first ones will grow out of Series 1–4.*
