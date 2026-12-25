@@ -309,7 +309,8 @@
       "title": "What Is an Agent Loop?",
       "path": "basics/what-is-an-agent-loop.md",
       "stage": 2,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "How does an agent decide what to do next?"
     },
     {
       "slug": "what-is-rag",

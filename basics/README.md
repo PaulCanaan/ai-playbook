@@ -5,7 +5,7 @@ Look up a question whenever it comes up. Each article starts with a short answer
 ## What happens when I ask AI a question?
 
 - [Why does a language model sound so sure?](what-is-an-llm.md)
-- [What Is an Agent Loop?](what-is-an-agent-loop.md)
+- [How does an agent decide what to do next?](what-is-an-agent-loop.md)
 - [Why did it forget the beginning of our conversation?](what-is-a-context-window.md)
 - [Why count tokens when we already have words?](what-is-a-token.md)
 - [What Is Inference?](what-is-inference.md)
