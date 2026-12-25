@@ -9,7 +9,7 @@ practical.*
 - Repository created by Paul on 2026-10-30 and seeded the same day with the
   v3 structure he approved: frame (AGENTS.md, README.md, index.json,
   templates), Article 001, glossary, patterns, and the skills shelf.
-- **Catalog v3** assigns category-local IDs. AI Philosophy AP-01–06,
+- **Catalog v3** assigns category-local IDs. AI Philosophy AP-01–07,
   The Basics TB-01–14 and Pro Tips PT-01–04 are published.
   Prior series numbers in the session log are historical. The catalog
   records the old paths, which point directly to the current articles.
@@ -29,8 +29,8 @@ practical.*
 
 ## Next candidates
 
-- [Editorial roadmap](EDITORIAL-ROADMAP.md) reserves AP-07 through AP-27.
-  Next is AP-07 on going slower. Paul’s eight
+- [Editorial roadmap](EDITORIAL-ROADMAP.md) reserves AP-08 through AP-27.
+  Next is AP-08 on HR skills. Paul’s eight
   takes come first in his order (AP-06–13). Editorial suggestions begin
   with AP-14, Whose Writing Is It Anyway? TB-15 and PT-05 remain open.
   Three additional ideas from Paul on agency, reading and writing are in
@@ -41,6 +41,9 @@ practical.*
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — Published AP-07 from Paul’s reflections on AI anxiety,
+  calling, learning and Sabbath. Featured it on the homepage.
 
 - **2026-12-25** — Added three separate discussion ideas to the roadmap
   without moving numbered essays. Titles are provisional.

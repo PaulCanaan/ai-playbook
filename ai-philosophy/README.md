@@ -32,4 +32,8 @@ AI can work on several projects at once. What happens to my attention when they 
 
 I’d recommend asking AI to help you find a counselor. I wouldn’t recommend asking it to be your counselor.
 
+### [07 · AI Helps Us Go Faster. We Can Actually Go Slower.](07-ai-helps-us-go-faster-we-can-actually-go-slower.md)
+
+Honestly, I’ve taken on more projects since I started using AI. That’s why I said we CAN go slower.
+
 [What’s next in AI Philosophy?](../EDITORIAL-ROADMAP.md)

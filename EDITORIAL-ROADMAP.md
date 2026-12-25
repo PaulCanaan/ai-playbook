@@ -10,7 +10,7 @@ In AP-06, “work on you” refers to the Holy Spirit’s work of sanctification
 
 AI Philosophy is where I want to spend the most time on that question. Some of these titles take a position. Others describe experiments I’d like to try. The questions below are starting points for drafts.
 
-**Next up · AP-07 · AI Helps Us Go Faster. We Can Actually Go Slower.**
+**Next up · AP-08 · HR Skills Might Matter More in the Age of AI**
 
 The first eight essays follow Paul’s hot takes in the order he shared them. The remaining fourteen are editorial suggestions to consider afterward.
 
@@ -18,7 +18,7 @@ The first eight essays follow Paul’s hot takes in the order he shared them. Th
 
 | Category | Published | Next | Editorial focus |
 | --- | --- | --- | --- |
-| [AI Philosophy](ai-philosophy/README.md) | AP-01–06 | AP-07 | Essays, personal experience and arguments worth challenging |
+| [AI Philosophy](ai-philosophy/README.md) | AP-01–07 | AP-08 | Essays, personal experience and arguments worth challenging |
 | [The Basics](basics/README.md) | TB-01–14 | TB-15 | Explain a term when it helps someone follow a conversation |
 | [Pro Tips](pro-tips/README.md) | PT-01–04 | PT-05 | Try a task in a specific tool and show how to check the result |
 
@@ -32,11 +32,9 @@ Each category starts at 01. The prefix keeps references clear across categories.
 
 I’d recommend asking AI to help you find a counselor. I wouldn’t recommend asking it to be your counselor.
 
-### AP-07 · AI Helps Us Go Faster. We Can Actually Go Slower.
+**Published · [AP-07 · AI Helps Us Go Faster. We Can Actually Go Slower.](ai-philosophy/07-ai-helps-us-go-faster-we-can-actually-go-slower.md)**
 
-If AI gives me an hour back, why am I so quick to hand it another assignment?
-
-Follow a saved hour into the rest of the day. Leave room to read a book, go for a walk or spend time with family. Resist the temptation to justify the walk by how much more productive it might make me tomorrow. What if the walk was what I wanted time for in the first place?
+Honestly, I’ve taken on more projects since I started using AI. That’s why I said we CAN go slower.
 
 ### AP-08 · HR Skills Might Matter More in the Age of AI
 
