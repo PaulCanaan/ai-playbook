@@ -15,4 +15,4 @@ of the idea or one way to check it. Leave setup to linked resources.
 Save the reader's question in index.json as question, and update both
 README indexes. Keep the numbered stage for optional technical reading. -->
 
-[More questions](README.md) · [AI Playbook](../README.md)
+[AI Playbook](../README.md)
