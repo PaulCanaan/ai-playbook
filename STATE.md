@@ -29,7 +29,7 @@ practical.*
 
 ## Next candidates
 
-- [Editorial roadmap](EDITORIAL-ROADMAP.md) reserves AP-06 through AP-22.
+- [Editorial roadmap](EDITORIAL-ROADMAP.md) reserves AP-06 through AP-27.
   Start with AP-06, Whose Writing Is It Anyway? TB-15 and PT-05 remain open.
   Four earlier outlines remain in the catalog backlog without new IDs.
 - The 2026-11-21 skills batch (twenty-one compact stories, one per skill
@@ -38,6 +38,11 @@ practical.*
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — Eight ideas from Paul sharpen AP-13, AP-15 and AP-21
+  and add AP-23–27. Treat adoption timelines, lab budgets and the 2027
+  outlook as observations, research questions or predictions. Confirm
+  proposed illustrations and experiments before claiming lived results.
 
 - **2026-12-25** — Paul requested independent numbering from 01. Migrated
   the catalog, canonical filenames, templates, navigation and references.

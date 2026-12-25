@@ -309,7 +309,7 @@
       "id": "AP-13",
       "number": 13,
       "category": "ai-philosophy",
-      "title": "What Am I Saving Time For?",
+      "title": "AI Helps Us Go Faster. We Can Actually Go Slower.",
       "theme": "Purpose",
       "season": 1,
       "status": "Planned"
@@ -327,8 +327,8 @@
       "id": "AP-15",
       "number": 15,
       "category": "ai-philosophy",
-      "title": "Will Everyone Become a Manager?",
-      "theme": "Work",
+      "title": "HR Skills Might Matter More in the Age of AI",
+      "theme": "People and work",
       "season": 2,
       "status": "Planned"
     },
@@ -382,7 +382,7 @@
       "number": 21,
       "category": "ai-philosophy",
       "title": "What Is AI Forming Us Into?",
-      "theme": "Habits",
+      "theme": "Formation",
       "season": 2,
       "status": "Planned"
     },
@@ -393,6 +393,51 @@
       "title": "Artificial Intelligence and the Image of God",
       "theme": "Theological anthropology",
       "season": 2,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-23",
+      "number": 23,
+      "category": "ai-philosophy",
+      "title": "Let AI Work for You, Not Work on You",
+      "theme": "Agency",
+      "season": 3,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-24",
+      "number": 24,
+      "category": "ai-philosophy",
+      "title": "The Harness Matters More Than the Model",
+      "theme": "Tool design",
+      "season": 3,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-25",
+      "number": 25,
+      "category": "ai-philosophy",
+      "title": "Why I Think Personal Agents Will Be Everyday AI",
+      "theme": "Adoption",
+      "season": 3,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-26",
+      "number": 26,
+      "category": "ai-philosophy",
+      "title": "Who Actually Needs an ADE?",
+      "theme": "Access and cost",
+      "season": 3,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-27",
+      "number": 27,
+      "category": "ai-philosophy",
+      "title": "Why I’d Rather Share the Tip Than Spend the Tokens Twice",
+      "theme": "Stewardship",
+      "season": 3,
       "status": "Planned"
     }
   ],
