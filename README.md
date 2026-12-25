@@ -18,6 +18,26 @@ Have ten minutes? [Try planning an evening](learning-path.md) with whatever assi
 
 If you come across an unfamiliar word, there’s a [glossary](glossary.md) and a collection of [short explanations](basics/README.md). The [technical reading list](resources/README.md) is optional.
 
+<details>
+<summary>Look up a concept or tool</summary>
+
+- [Why does a language model sound so sure?](basics/what-is-an-llm.md)
+- [What Is a Token?](basics/what-is-a-token.md)
+- [What Is a Context Window?](basics/what-is-a-context-window.md)
+- [What Is a CLI?](basics/what-is-a-cli.md)
+- [What Is an API?](basics/what-is-an-api.md)
+- [What Is MCP?](basics/what-is-mcp.md)
+- [What Is an Agent Loop?](basics/what-is-an-agent-loop.md)
+- [What Is RAG?](basics/what-is-rag.md)
+- [What Is GitHub?](basics/what-is-github.md)
+- [What Is Obsidian?](basics/what-is-obsidian.md)
+- [What Is an Embedding?](basics/what-is-an-embedding.md)
+- [What Is AI Infrastructure?](basics/what-is-ai-infrastructure.md)
+- [What Is Inference?](basics/what-is-inference.md)
+- [What Is an IDE?](basics/what-is-an-ide.md)
+
+</details>
+
 ## All articles
 
 ### The Personal Agent
@@ -45,8 +65,6 @@ What happened when I started asking AI to help me plan my week, host people and 
 ### AI for Ministry Operations
 
 How might AI help us pay closer attention to the people we serve? Essays to come.
-
-
 
 ### Learning by Building
 

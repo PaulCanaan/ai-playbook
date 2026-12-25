@@ -261,7 +261,8 @@
       "title": "What Is an LLM?",
       "path": "basics/what-is-an-llm.md",
       "stage": 1,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "Why does a language model sound so sure?"
     },
     {
       "slug": "what-is-a-token",

@@ -4,7 +4,7 @@ Look up a question whenever it comes up. Each article starts with a short answer
 
 ## What happens when I ask AI a question?
 
-- [What Is an LLM?](what-is-an-llm.md)
+- [Why does a language model sound so sure?](what-is-an-llm.md)
 - [What Is an Agent Loop?](what-is-an-agent-loop.md)
 - [What Is a Context Window?](what-is-a-context-window.md)
 - [What Is a Token?](what-is-a-token.md)
