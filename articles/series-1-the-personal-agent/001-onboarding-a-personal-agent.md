@@ -1,3 +1,3 @@
-# [Getting to Know My Personal AI Assistant](../../ai-philosophy/001-getting-to-know-my-personal-ai-assistant.md)
+# [AP-01 · Getting to Know My Personal AI Assistant](../../ai-philosophy/01-getting-to-know-my-personal-ai-assistant.md)
 
-Article 001 now lives in [AI Philosophy](../../ai-philosophy/README.md).
+[Browse AI Philosophy](../../ai-philosophy/README.md)

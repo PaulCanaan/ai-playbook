@@ -1,3 +1,3 @@
-# [The App Was Empty](../../pro-tips/011-the-app-was-empty.md)
+# [PT-03 · The App Was Empty](../../pro-tips/03-the-app-was-empty.md)
 
-Article 011 now lives in [Pro Tips](../../pro-tips/README.md).
+[Browse Pro Tips](../../pro-tips/README.md)

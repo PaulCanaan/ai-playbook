@@ -9,13 +9,10 @@ practical.*
 - Repository created by Paul on 2026-10-30 and seeded the same day with the
   v3 structure he approved: frame (AGENTS.md, README.md, index.json,
   templates), Article 001, glossary, patterns, and the skills shelf.
-- **AI Philosophy** is the primary category. Articles 001, 002, 007, 010
-  and 013 explore agency, memory, learning and preference.
-- **Pro Tips** includes 008, 009, 011 and 012. The last two cover Muse
-  Spaces and ChatGPT Dot respectively.
-- **Catalog v2** uses three categories. The old numbered series folders
-  hold links for existing bookmarks. Read the current article at its path
-  in index.json. Keep planned IDs 003–006 reserved. Next free ID is 014.
+- **Catalog v3** assigns category-local IDs. AI Philosophy AP-01–05,
+  The Basics TB-01–14 and Pro Tips PT-01–04 are published.
+  Prior series numbers in the session log are historical. The catalog
+  records the old paths, which point directly to the current articles.
 - **Skills:** none published. skills/README.md explains the shelf and the
   publishing rule.
 - **The Basics:** the concept layer is live — basics/ holds fourteen articles
@@ -32,15 +29,19 @@ practical.*
 
 ## Next candidates
 
-- Prioritize Paul's AI Philosophy essays. Distinguish his own claims from
-  suggested interpretations. For Pro Tips, look for a specific task Paul
-  has tried in a named tool. The four outlines in index.json are optional.
+- [Editorial roadmap](EDITORIAL-ROADMAP.md) reserves AP-06 through AP-22.
+  Start with AP-06, Whose Writing Is It Anyway? TB-15 and PT-05 remain open.
+  Four earlier outlines remain in the catalog backlog without new IDs.
 - The 2026-11-21 skills batch (twenty-one compact stories, one per skill
   the owner and agent built together) is queued in the story log, but it
   has no series, article numbers, or order on record yet — shipping it
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — Paul requested independent numbering from 01. Migrated
+  the catalog, canonical filenames, templates, navigation and references.
+  Added the two-season Philosophy roadmap in publication order.
 
 - **2026-12-25** — Replaced the four series with AI Philosophy, The Basics
   and Pro Tips. Moved the nine numbered pieces, preserved their former

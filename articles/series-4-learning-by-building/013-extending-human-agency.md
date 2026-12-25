@@ -1,3 +1,3 @@
-# [Extending Human Agency](../../ai-philosophy/013-extending-human-agency.md)
+# [AP-05 · Extending Human Agency](../../ai-philosophy/05-extending-human-agency.md)
 
-Article 013 now lives in [AI Philosophy](../../ai-philosophy/README.md).
+[Browse AI Philosophy](../../ai-philosophy/README.md)

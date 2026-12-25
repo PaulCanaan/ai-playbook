@@ -1,4 +1,6 @@
 ---
+id: TB-NN
+entry: 0
 title: "What Is X?"
 type: basics
 category: basics
@@ -8,9 +10,10 @@ status: Living
 related: []
 ---
 
-# What Is X?
+# NN · What Is X?
 
-<!-- Replace this comment with a short answer and a concrete example.
+<!-- Set NN to the padded number and entry to the integer.
+Replace this comment with a short answer and a concrete example.
 Use a question a reader might bring from everyday life. Show one limit
 of the idea or one way to check it. Leave setup to linked resources.
 Save the reader's question in index.json as question, and update both

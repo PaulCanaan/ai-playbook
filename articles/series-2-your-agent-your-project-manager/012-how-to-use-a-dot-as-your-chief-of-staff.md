@@ -1,3 +1,3 @@
-# [What Am I Delegating When I Delegate to AI?](../../pro-tips/012-delegating-to-ai.md)
+# [PT-04 · What Am I Delegating When I Delegate to AI?](../../pro-tips/04-delegating-to-ai.md)
 
-Article 012 now lives in [Pro Tips](../../pro-tips/README.md).
+[Browse Pro Tips](../../pro-tips/README.md)
