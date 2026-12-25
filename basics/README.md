@@ -24,7 +24,7 @@ Look up a question whenever it comes up. Each article starts with a short answer
 
 ## What do developers use?
 
-- [What Is a CLI?](what-is-a-cli.md)
+- [What’s a CLI, and do I need one?](what-is-a-cli.md)
 - [What Is an IDE?](what-is-an-ide.md)
 - [What Is AI Infrastructure?](what-is-ai-infrastructure.md)
 

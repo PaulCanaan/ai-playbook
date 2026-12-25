@@ -24,7 +24,7 @@ If you come across an unfamiliar word, there’s a [glossary](glossary.md) and a
 - [Why does a language model sound so sure?](basics/what-is-an-llm.md)
 - [Why count tokens when we already have words?](basics/what-is-a-token.md)
 - [Why did it forget the beginning of our conversation?](basics/what-is-a-context-window.md)
-- [What Is a CLI?](basics/what-is-a-cli.md)
+- [What’s a CLI, and do I need one?](basics/what-is-a-cli.md)
 - [What Is an API?](basics/what-is-an-api.md)
 - [What Is MCP?](basics/what-is-mcp.md)
 - [What Is an Agent Loop?](basics/what-is-an-agent-loop.md)

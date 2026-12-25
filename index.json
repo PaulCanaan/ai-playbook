@@ -285,7 +285,8 @@
       "title": "What Is a CLI?",
       "path": "basics/what-is-a-cli.md",
       "stage": 1,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "What’s a CLI, and do I need one?"
     },
     {
       "slug": "what-is-an-api",
