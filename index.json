@@ -277,7 +277,8 @@
       "title": "What Is a Context Window?",
       "path": "basics/what-is-a-context-window.md",
       "stage": 1,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "Why did it forget the beginning of our conversation?"
     },
     {
       "slug": "what-is-a-cli",
