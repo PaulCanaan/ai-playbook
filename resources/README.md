@@ -74,6 +74,4 @@ Paul seeded this list on 2026-10-30; his agent added four more the same day
 
 ---
 
-*Following these in order? The [learning path](../learning-path.md) arranges
-them into stages, with a practice step and a "ready to move on" check for
-each.*
+[Try a short experiment](../learning-path.md) · [Browse concepts by question](../basics/README.md)

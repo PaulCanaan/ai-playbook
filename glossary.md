@@ -1,140 +1,87 @@
 # Glossary
 
-A few words that come up in the stories and optional reading.
+A few words from the [stories](README.md) and the [optional reading](basics/README.md).
+
+**Agent loop** — An assistant takes a step, checks the result and decides what to do next. [How does an agent decide what to do next?](basics/what-is-an-agent-loop.md)
 
 **AI agent** — An assistant that can work through a task in steps, using the tools and information available to it. See [the agent loop](basics/what-is-an-agent-loop.md).
 
-**AI infrastructure** — The physical and rented machinery a model runs
-on: specialized chips, servers, data centers, networks, and the hosting
-services that serve models through an API. Full article:
-[What is AI infrastructure?](basics/what-is-ai-infrastructure.md)
+**AI infrastructure** — The computers, networks, storage and services that make running a model possible. [Where does the work happen when I use AI?](basics/what-is-ai-infrastructure.md)
 
-**Agent loop** — The repeating cycle an agent works in: observe the
-current state, decide the next step, act (often by calling a tool), and
-observe the result — until the task is done or a rule stops it. Full
-article: [What is an agent loop?](basics/what-is-an-agent-loop.md)
+**API** — An application programming interface describes how one program can request information or actions from another. [How does an assistant read a calendar through an API?](basics/what-is-an-api.md)
 
-**API** — A defined set of requests one program can make of another, and
-the answers it can expect back — the menu, not the kitchen. Full article:
-[What is an API?](basics/what-is-an-api.md)
 **Boundary** — A limit you set on what an assistant can do, such as asking before changing a commitment.
 
-
-**CLI** — A command line interface: controlling a computer by typing
-precise text commands instead of clicking. Full article:
-[What is a CLI?](basics/what-is-a-cli.md)
+**CLI** — A command-line interface lets you type commands to run tasks. [What’s a CLI, and do I need one?](basics/what-is-a-cli.md)
 
 **Coding agent** — An AI assistant that can work with code, such as editing files or running tests in an authorized workspace.
 
-**Commit** — One saved change to a repository, with a short note saying what
-changed and why. A repository's history is a chain of commits; any of them
-can be revisited.
+**Commit** — A saved version of a project with a message explaining the change.
 
-**Context** — Everything the agent knows about you and your work at the
-moment it acts: your identity, preferences, project state, and the
-conversation so far. The quality of the context decides the quality of the
-work.
+**Context** — The information available to the assistant when it works on a request.
 
-**Context pack** — A small, named bundle of context files loaded together
-for one kind of work, so the agent loads what the job needs instead of
-the whole memory every time.
+**Context pack** — A small, named bundle of context files loaded together for one kind of work, so the agent loads what the job needs instead of the whole memory every time.
 
-**Context window** — The amount of text, counted in tokens, that a model
-can hold in view at one time while it answers; anything outside it might
-as well not exist for that answer. Full article:
-[What is a context window?](basics/what-is-a-context-window.md)
+**Context window** — How much a model can work with at once. [Why did it forget the beginning of our conversation?](basics/what-is-a-context-window.md)
 
 **Dashboard** — A page that gathers information you want to see together, such as balances and upcoming payments.
-**Debrief** — A short conversation after an event about what worked, what changed and what you would do again.
 
+**Debrief** — A short conversation after an event about what worked, what changed and what you would do again.
 
 **Dot** — The personal assistant I used in [the directory story](articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md).
 
-**Durable context** — The facts about a person that stay true across
-months: who they are, how they work, what they value, what their standing
-rules are. The opposite of today's status, which belongs in a tracker.
+**Durable context** — The facts about a person that stay true across months: who they are, how they work, what they value, what their standing rules are. The opposite of today's status, which belongs in a tracker.
 
-**Embedding** — A list of numbers that stands for a piece of text by its
-meaning, so that pieces with similar meanings get similar numbers and a
-computer can find things by meaning instead of by matching exact words.
-Full article: [What is an embedding?](basics/what-is-an-embedding.md)
+**Embedding** — A numerical representation that can help find related passages. [Can an embedding help find an idea I worded differently?](basics/what-is-an-embedding.md)
 
-**GitHub** — A place to share files, compare recorded versions and review proposed changes. [A short example](basics/what-is-github.md).
+**GitHub** — A place to share files, compare recorded versions and review proposed changes. [How do I see what changed on GitHub?](basics/what-is-github.md)
 
-**IDE** — An integrated development environment: a program that brings
-together a text editor, a file browser, a terminal, and tools for running
-and checking code, so writing software happens in one place. Full article:
-[What is an IDE?](basics/what-is-an-ide.md)
+**Human agency** — Our ability to make choices and act on them. [Where my experiments started](articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md).
 
-**Inference** — Running a trained model to produce an answer: feeding it
-input and letting it generate output, one token at a time. Training builds
-the model; inference uses it. Full article:
-[What is inference?](basics/what-is-inference.md)
+**IDE** — An integrated development environment brings tools for writing and checking software together. [What’s an IDE, and who needs one?](basics/what-is-an-ide.md)
+
+**Inference** — Running a trained model on an input to produce an output. [What does inference mean while I wait for an answer?](basics/what-is-inference.md)
 
 **Kanban** — A way of arranging work as cards in columns: each card is one item, each column is a stage. Moving the card moves the work.
 
-**LLM** — A large language model: a program trained on enormous amounts
-of text to predict what should come next, and the engine underneath every
-agent in this playbook. Full article: [What is an LLM?](basics/what-is-an-llm.md)
+**LLM** — A large language model generates language by predicting what could come next. [Why does a language model sound so sure?](basics/what-is-an-llm.md)
 
-**Markdown** — A way of writing formatted text with simple characters —
-`#` for headings, `-` for lists — in plain-text files any program can read.
-This playbook, and the context files it describes, are written in Markdown.
+**Markdown** — A way of writing formatted text with simple characters — `#` for headings, `-` for lists — in plain-text files any program can read. This playbook, and the context files it describes, are written in Markdown.
 
-**MCP** — The Model Context Protocol: an open standard for connecting AI
-applications to tools and data through one common plug. Full article:
-[What is MCP?](basics/what-is-mcp.md)
+**MCP** — Model Context Protocol gives AI applications a common way to discover and use connected tools. [What does an MCP connection let AI do?](basics/what-is-mcp.md)
 
-**Orchestrator** — The main chat's role in a multi-room setup: it routes
-each piece of work to the right project room, keeps the cross-project
-decisions, and reviews the whole picture on a rhythm.
+**Obsidian** — A note-taking app that lets you link plain-text notes together. [What makes an Obsidian vault useful?](basics/what-is-obsidian.md)
 
-**Obsidian** — An app for notes and knowledge that keeps everything as
-plain Markdown files in a folder on your own computer, linked into a web
-you own outright. Full article: [What is Obsidian?](basics/what-is-obsidian.md)
-**Operations loop** — The cycle an app lives in after it ships: use it, find the failure, write the rule, use it again. The app improves by being used, not by being finished.
+**Operations loop** — Using something you built, spotting a problem, making a change and trying it again.
 
+**Orchestrator** — An assistant that coordinates several tasks and brings their results together.
 
 **Personal agent** — An AI agent you give ongoing responsibilities and context about your work. What it remembers depends on the setup.
 
-**Personal Context OS** — The author's name for his durable context layer:
-a private repository of curated Markdown files — identity, preferences,
-domains, projects — that any assistant can load. "OS" because it works like
-an operating system for the agent: the stable layer everything else runs
-on.
+**Personal Context OS** — My shorthand for a set of private notes about how I work. [How I choose what goes in them](articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md).
 
-**Prompt** — What you type (or say) to an AI to ask for something. In this
-playbook the word matters less than people think: durable context and clear
-structure do more work than clever prompt wording.
+**Prompt** — The question or instructions you give an assistant.
 
-**RAG** — Retrieval-augmented generation: before answering, a system
-retrieves relevant passages from a document collection and puts them in
-the context window, so the model answers from those passages instead of
-from memory alone. Full article: [What is RAG?](basics/what-is-rag.md)
-**Refresh rhythm** — The schedule on which a living surface rebuilds itself from its sources: every morning, every hour, or after every change. The rhythm is part of the system, not an afterthought.
-**Read-back** — Verifying a change by reading the live result afterward, not by trusting the success message. The "ok" is a claim; the read-back is the evidence.
+**RAG** — Retrieval-augmented generation uses material found in a collection to help produce an answer. [How can AI answer from my notes with RAG?](basics/what-is-rag.md)
 
+**Read-back** — Opening the place where a change should appear and checking what actually happened.
 
+**Refresh rhythm** — How often the information gets updated. My weekly overview gets a fresh start each morning.
 
-**Repository** — One stored project on GitHub: a folder of files plus its
-entire history. Often shortened to "repo."
-**Rolling window** — A view that always starts today and looks forward a fixed number of days, instead of a fixed calendar week. Today first; the past drops off on its own.
+**Repository** — The files of a project and their recorded history. Often shortened to “repo.”
 
+**Rolling window** — A span of time that moves with you. My seven-day view starts today, whatever day of the week that happens to be.
 
-**Side chat** — A separate conversation dedicated to one project or area of
-life. It accumulates deep context about its own project and, by design, does
-not share context with the other rooms.
-**Silent failure** — A step that reports success while changing nothing: a sync that saved nothing, a call that ignored a field. Silent failures are the ones live use exists to catch.
+**Side chat** — A conversation I keep for one project. Which details can carry over between conversations depends on the assistant and its settings.
 
+**Silent failure** — An action that fails without an obvious warning, like an update that reports success but saves nothing.
 
 **Skill** — Reusable instructions for a task, sometimes shared with examples or scripts. [Skills](skills/README.md).
-**Space** — A small web surface built for one job, fed by the records you already keep and rebuilt on a schedule, so it stays current without anyone opening it and editing it by hand.
+
+**Space** — In the tracker story, the workspace where I built and used the app.
+
 **Standing rule** — An instruction you want applied again when the same circumstances come up. Check the next result to see whether it worked.
 
-
-
-**Token** — The small chunk of text — often part of a word — that an LLM
-reads and writes one at a time; the unit context, cost, and speed are
-measured in. Full article: [What is a token?](basics/what-is-a-token.md)
+**Token** — A small unit a model processes, often a word or part of one. [Why count tokens when we already have words?](basics/what-is-a-token.md)
 
 **Workboard** — A page where you can see and update work, for example by moving a task from planned to done.
