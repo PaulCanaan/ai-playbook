@@ -31,28 +31,19 @@
   "articles": [
     {
       "number": 1,
-      "title": "Onboarding a Personal Agent",
+      "title": "Getting to Know My Personal AI Assistant",
       "series": 1,
       "path": "articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md",
       "date": "2026-10-30",
       "status": "Living",
       "patterns": [
         1,
-        2,
-        3,
-        4,
-        5,
-        6
+        3
       ],
       "terms": [
-        "ai-agent",
         "personal-agent",
-        "github",
-        "repository",
-        "commit",
         "context",
-        "side-chat",
-        "orchestrator"
+        "side-chat"
       ]
     },
     {

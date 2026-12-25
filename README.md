@@ -24,7 +24,7 @@ If you come across an unfamiliar word, there’s a [glossary](glossary.md) and a
 
 What I want an assistant to know about me, and who gets to decide.
 
-- 001 · [Onboarding a Personal Agent](articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md)
+- 001 · [Getting to Know My Personal AI Assistant](articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md)
 - 002 · [How Much Do I Want AI to Remember?](articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md)
 - 003 · Separating Memory from Management *(planned)*
 - 004 · One Room per Project *(planned)*
