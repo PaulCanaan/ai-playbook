@@ -325,7 +325,8 @@
       "title": "What Is GitHub?",
       "path": "basics/what-is-github.md",
       "stage": 1,
-      "track": "tools"
+      "track": "tools",
+      "question": "How do I see what changed on GitHub?"
     },
     {
       "slug": "what-is-obsidian",
