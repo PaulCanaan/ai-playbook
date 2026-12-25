@@ -349,7 +349,8 @@
       "title": "What Is AI Infrastructure?",
       "path": "basics/what-is-ai-infrastructure.md",
       "stage": 4,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "Where does the work happen when I use AI?"
     },
     {
       "slug": "what-is-inference",

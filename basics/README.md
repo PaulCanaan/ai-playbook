@@ -26,6 +26,6 @@ Look up a question whenever it comes up. Each article starts with a short answer
 
 - [What’s a CLI, and do I need one?](what-is-a-cli.md)
 - [What Is an IDE?](what-is-an-ide.md)
-- [What Is AI Infrastructure?](what-is-ai-infrastructure.md)
+- [Where does the work happen when I use AI?](what-is-ai-infrastructure.md)
 
 [Back to the Playbook](../README.md) · [Glossary](../glossary.md)
