@@ -20,7 +20,7 @@ Look up a question whenever it comes up. Each article starts with a short answer
 
 - [What Is GitHub?](what-is-github.md)
 - [How does an assistant read a calendar through an API?](what-is-an-api.md)
-- [What Is MCP?](what-is-mcp.md)
+- [What does an MCP connection let AI do?](what-is-mcp.md)
 
 ## What do developers use?
 

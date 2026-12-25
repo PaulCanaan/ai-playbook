@@ -301,7 +301,8 @@
       "title": "What Is MCP?",
       "path": "basics/what-is-mcp.md",
       "stage": 1,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "What does an MCP connection let AI do?"
     },
     {
       "slug": "what-is-an-agent-loop",
