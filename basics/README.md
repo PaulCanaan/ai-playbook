@@ -14,7 +14,7 @@ Look up a question whenever it comes up. Each article starts with a short answer
 
 - [How can AI answer from my notes with RAG?](what-is-rag.md)
 - [What Is an Embedding?](what-is-an-embedding.md)
-- [What Is Obsidian?](what-is-obsidian.md)
+- [What makes an Obsidian vault useful?](what-is-obsidian.md)
 
 ## How do I read this project or connect an app?
 

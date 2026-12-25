@@ -333,7 +333,8 @@
       "title": "What Is Obsidian?",
       "path": "basics/what-is-obsidian.md",
       "stage": 4,
-      "track": "tools"
+      "track": "tools",
+      "question": "What makes an Obsidian vault useful?"
     },
     {
       "slug": "what-is-an-embedding",
