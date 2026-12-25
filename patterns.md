@@ -24,7 +24,7 @@ I give a long-running project its own conversation. When I have to visit every c
 
 Decide in advance who can send, spend or publish. I can ask for a draft and still keep the decision about whether anyone will see it.
 
-[AP-03](ai-philosophy/03-whose-ai-assistant-are-we-setting-up.md) · [AP-04](ai-philosophy/04-what-if-we-skip-part-of-the-plan.md) · [PT-04](pro-tips/04-delegating-to-ai.md) · [AP-05](ai-philosophy/05-extending-human-agency.md)
+[AP-03](ai-philosophy/03-whose-ai-assistant-are-we-setting-up.md) · [AP-04](ai-philosophy/04-what-if-we-skip-part-of-the-plan.md) · [PT-04](pro-tips/04-delegating-to-ai.md) · [AP-05](ai-philosophy/05-extending-human-agency.md) · [PT-06](pro-tips/06-muse-network.md)
 
 ## Pattern 5 — Minimum viable complexity
 
@@ -36,4 +36,4 @@ What would happen if I took a step out? Sometimes the most helpful change is hav
 
 Open the place where the change should appear. Then ask whether the person relying on it can actually do what they came to do.
 
-[PT-02](pro-tips/02-when-does-your-week-start.md) · [PT-03](pro-tips/03-the-app-was-empty.md) · [PT-04](pro-tips/04-delegating-to-ai.md)
+[PT-02](pro-tips/02-when-does-your-week-start.md) · [PT-03](pro-tips/03-the-app-was-empty.md) · [PT-04](pro-tips/04-delegating-to-ai.md) · [PT-06](pro-tips/06-muse-network.md)

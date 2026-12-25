@@ -54,6 +54,8 @@ A few words from the [stories](README.md) and the [optional reading](basics/READ
 
 **Markdown** — A way of writing formatted text with simple characters — `#` for headings, `-` for lists — in plain-text files any program can read. This playbook, and the context files it describes, are written in Markdown.
 
+**Muse Network** — A way for two people's personal assistants to talk and work together, within rules each person sets. [What happens when our assistants can talk to each other?](pro-tips/06-muse-network.md)
+
 **MCP** — Model Context Protocol gives AI applications a common way to discover and use connected tools. [What does an MCP connection let AI do?](basics/11-what-is-mcp.md)
 
 **Obsidian** — A note-taking app that lets you link plain-text notes together. [What makes an Obsidian vault useful?](basics/08-what-is-obsidian.md)
