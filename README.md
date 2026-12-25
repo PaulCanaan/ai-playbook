@@ -30,7 +30,7 @@ What I want an assistant to know about me, and who gets to decide.
 - 004 · One Room per Project *(planned)*
 - 005 · Guardrails That Keep You in Charge *(planned)*
 - 006 · What Breaks *(planned)*
-- 007 · [Onboarding Someone Else](articles/series-1-the-personal-agent/007-onboarding-someone-else.md)
+- 007 · [Whose AI Assistant Are We Setting Up?](articles/series-1-the-personal-agent/007-onboarding-someone-else.md)
 
 ### Your Agent, Your Project Manager
 
