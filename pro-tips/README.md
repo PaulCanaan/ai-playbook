@@ -4,22 +4,18 @@
 
 Pick something you’re trying to do. Some of these tips come from specific tools. Others travel well across apps.
 
-## By tool
+### [01 · What Am I Supposed to Do with This Dashboard?](01-dashboard.md)
 
-### ChatGPT Dot · [What Am I Delegating When I Delegate to AI?](012-delegating-to-ai.md)
+**Dashboards** · Design a dashboard around the next thing you want to do.
 
-Give your Dot a job, a way to check it and a place to stop.
+### [02 · When Does Your Week Start?](02-when-does-your-week-start.md)
 
-### Muse Spaces · [The App Was Empty](011-the-app-was-empty.md)
+**Calendar assistants** · Teach a recurring overview to start today, then check it tomorrow.
 
-Check whether a successful sync actually saved anything.
+### [03 · The App Was Empty](03-the-app-was-empty.md)
 
-## Across tools
+**Muse Spaces** · Check whether a successful sync actually saved anything.
 
-### Calendar assistants · [When Does Your Week Start?](009-when-does-your-week-start.md)
+### [04 · What Am I Delegating When I Delegate to AI?](04-delegating-to-ai.md)
 
-Teach a recurring overview to start today, then check it tomorrow.
-
-### Dashboards · [What Am I Supposed to Do with This Dashboard?](008-dashboard.md)
-
-Design a dashboard around the next thing you want to do.
+**ChatGPT Dot** · Give your Dot a job, a way to check it and a place to stop.

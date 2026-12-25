@@ -1,4 +1,5 @@
 ---
+id: AP-NN
 entry: 0
 title: "Article Title"
 category: ai-philosophy
@@ -8,10 +9,11 @@ patterns: []
 terms: []
 ---
 
-# Article NNN — Article Title
+# NN · Article Title
 
 <!-- Remove this comment when drafting. The metadata above is required.
-For Pro Tips, change category to pro-tips and include tool: "Tool name"
+Replace NN with the two-digit category number. Set entry to the integer.
+For Pro Tips, use PT-NN, change category to pro-tips and include tool: "Tool name"
 or an accurate task label. Add a short summary to the catalog. Link the
 new piece from the home page and its category index.
 

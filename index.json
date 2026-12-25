@@ -1,32 +1,35 @@
 {
   "name": "ai-playbook",
-  "version": 2,
+  "version": 3,
   "updated": "2026-12-25",
   "categories": [
     {
       "id": "ai-philosophy",
       "title": "AI Philosophy",
       "description": "What happens to us as we get used to asking AI for help?",
-      "path": "ai-philosophy/README.md"
+      "path": "ai-philosophy/README.md",
+      "prefix": "AP"
     },
     {
       "id": "basics",
       "title": "The Basics",
       "description": "Short answers to questions about AI terms and tools.",
-      "path": "basics/README.md"
+      "path": "basics/README.md",
+      "prefix": "TB"
     },
     {
       "id": "pro-tips",
       "title": "Pro Tips",
       "description": "Things to try with the tools you use, and ways to tell whether they worked.",
-      "path": "pro-tips/README.md"
+      "path": "pro-tips/README.md",
+      "prefix": "PT"
     }
   ],
   "articles": [
     {
       "number": 1,
       "title": "Getting to Know My Personal AI Assistant",
-      "path": "ai-philosophy/001-getting-to-know-my-personal-ai-assistant.md",
+      "path": "ai-philosophy/01-getting-to-know-my-personal-ai-assistant.md",
       "date": "2026-10-30",
       "status": "Living",
       "patterns": [
@@ -40,12 +43,17 @@
       ],
       "category": "ai-philosophy",
       "summary": "What can I ask an assistant to do once it knows something about me?",
-      "legacy_path": "articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md"
+      "legacy_number": 1,
+      "id": "AP-01",
+      "legacy_paths": [
+        "ai-philosophy/001-getting-to-know-my-personal-ai-assistant.md",
+        "articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md"
+      ]
     },
     {
       "number": 2,
       "title": "How Much Do I Want AI to Remember?",
-      "path": "ai-philosophy/002-how-much-do-i-want-ai-to-remember.md",
+      "path": "ai-philosophy/02-how-much-do-i-want-ai-to-remember.md",
       "date": "2026-12-22",
       "status": "Living",
       "patterns": [
@@ -59,12 +67,17 @@
       ],
       "category": "ai-philosophy",
       "summary": "Who gets to write the introduction when AI describes me?",
-      "legacy_path": "articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md"
+      "legacy_number": 2,
+      "id": "AP-02",
+      "legacy_paths": [
+        "ai-philosophy/002-how-much-do-i-want-ai-to-remember.md",
+        "articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md"
+      ]
     },
     {
-      "number": 7,
+      "number": 3,
       "title": "Whose AI Assistant Are We Setting Up?",
-      "path": "ai-philosophy/007-whose-ai-assistant-are-we-setting-up.md",
+      "path": "ai-philosophy/03-whose-ai-assistant-are-we-setting-up.md",
       "date": "2026-11-03",
       "status": "Living",
       "patterns": [
@@ -78,49 +91,17 @@
       ],
       "category": "ai-philosophy",
       "summary": "How much can I do for a beginner before I take away their opportunity to learn?",
-      "legacy_path": "articles/series-1-the-personal-agent/007-onboarding-someone-else.md"
+      "legacy_number": 7,
+      "id": "AP-03",
+      "legacy_paths": [
+        "ai-philosophy/007-whose-ai-assistant-are-we-setting-up.md",
+        "articles/series-1-the-personal-agent/007-onboarding-someone-else.md"
+      ]
     },
     {
-      "number": 8,
-      "title": "What Am I Supposed to Do with This Dashboard?",
-      "path": "pro-tips/008-dashboard.md",
-      "date": "2026-11-17",
-      "status": "Living",
-      "patterns": [
-        5
-      ],
-      "terms": [
-        "dashboard",
-        "workboard"
-      ],
-      "category": "pro-tips",
-      "summary": "Design a dashboard around the next thing you want to do.",
-      "tool": "Dashboards",
-      "legacy_path": "articles/series-2-your-agent-your-project-manager/008-from-records-to-workboards.md"
-    },
-    {
-      "number": 9,
-      "title": "When Does Your Week Start?",
-      "path": "pro-tips/009-when-does-your-week-start.md",
-      "date": "2026-11-24",
-      "status": "Living",
-      "patterns": [
-        1,
-        6
-      ],
-      "terms": [
-        "rolling-window",
-        "refresh-rhythm"
-      ],
-      "category": "pro-tips",
-      "summary": "Teach a recurring overview to start today, then check it tomorrow.",
-      "tool": "Calendar assistants",
-      "legacy_path": "articles/series-2-your-agent-your-project-manager/009-the-overview-that-maintains-itself.md"
-    },
-    {
-      "number": 10,
+      "number": 4,
       "title": "What If We Skip Part of the Plan?",
-      "path": "ai-philosophy/010-what-if-we-skip-part-of-the-plan.md",
+      "path": "ai-philosophy/04-what-if-we-skip-part-of-the-plan.md",
       "date": "2026-11-24",
       "status": "Living",
       "patterns": [
@@ -132,50 +113,17 @@
       ],
       "category": "ai-philosophy",
       "summary": "When does a choice I made once become a preference AI should remember?",
-      "legacy_path": "articles/series-2-your-agent-your-project-manager/010-planning-events-learning-preferences.md"
+      "legacy_number": 10,
+      "id": "AP-04",
+      "legacy_paths": [
+        "ai-philosophy/010-what-if-we-skip-part-of-the-plan.md",
+        "articles/series-2-your-agent-your-project-manager/010-planning-events-learning-preferences.md"
+      ]
     },
     {
-      "number": 11,
-      "title": "The App Was Empty",
-      "path": "pro-tips/011-the-app-was-empty.md",
-      "date": "2026-11-24",
-      "status": "Living",
-      "patterns": [
-        6
-      ],
-      "terms": [
-        "silent-failure",
-        "read-back"
-      ],
-      "category": "pro-tips",
-      "summary": "Check whether a successful sync actually saved anything.",
-      "tool": "Muse Spaces",
-      "legacy_path": "articles/series-2-your-agent-your-project-manager/011-how-we-build-an-app-on-muse-spaces.md"
-    },
-    {
-      "number": 12,
-      "title": "What Am I Delegating When I Delegate to AI?",
-      "path": "pro-tips/012-delegating-to-ai.md",
-      "date": "2026-12-16",
-      "status": "Living",
-      "patterns": [
-        4,
-        6
-      ],
-      "terms": [
-        "dot",
-        "personal-agent",
-        "standing-rule"
-      ],
-      "category": "pro-tips",
-      "summary": "Give your Dot a job, a way to check it and a place to stop.",
-      "tool": "ChatGPT Dot",
-      "legacy_path": "articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md"
-    },
-    {
-      "number": 13,
+      "number": 5,
       "title": "Extending Human Agency",
-      "path": "ai-philosophy/013-extending-human-agency.md",
+      "path": "ai-philosophy/05-extending-human-agency.md",
       "date": "2026-12-25",
       "status": "Living",
       "patterns": [
@@ -190,29 +138,262 @@
       ],
       "category": "ai-philosophy",
       "summary": "AI can work on several projects at once. What happens to my attention when they all need a decision?",
-      "legacy_path": "articles/series-4-learning-by-building/013-extending-human-agency.md"
+      "legacy_number": 13,
+      "id": "AP-05",
+      "legacy_paths": [
+        "ai-philosophy/013-extending-human-agency.md",
+        "articles/series-4-learning-by-building/013-extending-human-agency.md"
+      ]
+    },
+    {
+      "number": 1,
+      "title": "What Am I Supposed to Do with This Dashboard?",
+      "path": "pro-tips/01-dashboard.md",
+      "date": "2026-11-17",
+      "status": "Living",
+      "patterns": [
+        5
+      ],
+      "terms": [
+        "dashboard",
+        "workboard"
+      ],
+      "category": "pro-tips",
+      "summary": "Design a dashboard around the next thing you want to do.",
+      "tool": "Dashboards",
+      "legacy_number": 8,
+      "id": "PT-01",
+      "legacy_paths": [
+        "pro-tips/008-dashboard.md",
+        "articles/series-2-your-agent-your-project-manager/008-from-records-to-workboards.md"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "When Does Your Week Start?",
+      "path": "pro-tips/02-when-does-your-week-start.md",
+      "date": "2026-11-24",
+      "status": "Living",
+      "patterns": [
+        1,
+        6
+      ],
+      "terms": [
+        "rolling-window",
+        "refresh-rhythm"
+      ],
+      "category": "pro-tips",
+      "summary": "Teach a recurring overview to start today, then check it tomorrow.",
+      "tool": "Calendar assistants",
+      "legacy_number": 9,
+      "id": "PT-02",
+      "legacy_paths": [
+        "pro-tips/009-when-does-your-week-start.md",
+        "articles/series-2-your-agent-your-project-manager/009-the-overview-that-maintains-itself.md"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "The App Was Empty",
+      "path": "pro-tips/03-the-app-was-empty.md",
+      "date": "2026-11-24",
+      "status": "Living",
+      "patterns": [
+        6
+      ],
+      "terms": [
+        "silent-failure",
+        "read-back"
+      ],
+      "category": "pro-tips",
+      "summary": "Check whether a successful sync actually saved anything.",
+      "tool": "Muse Spaces",
+      "legacy_number": 11,
+      "id": "PT-03",
+      "legacy_paths": [
+        "pro-tips/011-the-app-was-empty.md",
+        "articles/series-2-your-agent-your-project-manager/011-how-we-build-an-app-on-muse-spaces.md"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "What Am I Delegating When I Delegate to AI?",
+      "path": "pro-tips/04-delegating-to-ai.md",
+      "date": "2026-12-16",
+      "status": "Living",
+      "patterns": [
+        4,
+        6
+      ],
+      "terms": [
+        "dot",
+        "personal-agent",
+        "standing-rule"
+      ],
+      "category": "pro-tips",
+      "summary": "Give your Dot a job, a way to check it and a place to stop.",
+      "tool": "ChatGPT Dot",
+      "legacy_number": 12,
+      "id": "PT-04",
+      "legacy_paths": [
+        "pro-tips/012-delegating-to-ai.md",
+        "articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md"
+      ]
     }
   ],
   "planned_articles": [
     {
-      "number": 3,
-      "title": "Separating Memory from Management",
-      "category": "pro-tips"
-    },
-    {
-      "number": 4,
-      "title": "One Room per Project",
-      "category": "pro-tips"
-    },
-    {
-      "number": 5,
-      "title": "Guardrails That Keep You in Charge",
-      "category": "ai-philosophy"
-    },
-    {
+      "id": "AP-06",
       "number": 6,
-      "title": "What Breaks",
-      "category": "ai-philosophy"
+      "category": "ai-philosophy",
+      "title": "Whose Writing Is It Anyway?",
+      "theme": "Authorship",
+      "season": 1,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-07",
+      "number": 7,
+      "category": "ai-philosophy",
+      "title": "Your AI Should Be Replaceable",
+      "theme": "Ownership",
+      "season": 1,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-08",
+      "number": 8,
+      "category": "ai-philosophy",
+      "title": "The Human-in-the-Loop Paradox",
+      "theme": "Authority",
+      "season": 1,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-09",
+      "number": 9,
+      "category": "ai-philosophy",
+      "title": "Create First, Learn Along the Way",
+      "theme": "Learning",
+      "season": 1,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-10",
+      "number": 10,
+      "category": "ai-philosophy",
+      "title": "The Illusion of Competence",
+      "theme": "Mastery",
+      "season": 1,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-11",
+      "number": 11,
+      "category": "ai-philosophy",
+      "title": "I Don’t Want AI to Agree with Me",
+      "theme": "Truth",
+      "season": 1,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-12",
+      "number": 12,
+      "category": "ai-philosophy",
+      "title": "You Probably Don’t Need Another AI Agent",
+      "theme": "Automation",
+      "season": 1,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-13",
+      "number": 13,
+      "category": "ai-philosophy",
+      "title": "What Am I Saving Time For?",
+      "theme": "Purpose",
+      "season": 1,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-14",
+      "number": 14,
+      "category": "ai-philosophy",
+      "title": "In Defense of Cognitive Friction",
+      "theme": "Formation",
+      "season": 2,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-15",
+      "number": 15,
+      "category": "ai-philosophy",
+      "title": "Will Everyone Become a Manager?",
+      "theme": "Work",
+      "season": 2,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-16",
+      "number": 16,
+      "category": "ai-philosophy",
+      "title": "GitHub Is Becoming Something Much Bigger Than a Place for Code",
+      "theme": "Knowledge",
+      "season": 2,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-17",
+      "number": 17,
+      "category": "ai-philosophy",
+      "title": "A Second Brain Shouldn’t Become My First Brain",
+      "theme": "Understanding",
+      "season": 2,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-18",
+      "number": 18,
+      "category": "ai-philosophy",
+      "title": "How Autonomous Should AI Be?",
+      "theme": "Boundaries",
+      "season": 2,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-19",
+      "number": 19,
+      "category": "ai-philosophy",
+      "title": "Intelligence Is Becoming Abundant. What’s Becoming Scarce?",
+      "theme": "Value",
+      "season": 2,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-20",
+      "number": 20,
+      "category": "ai-philosophy",
+      "title": "Can AI Make Me a Better Bible Scholar?",
+      "theme": "Scholarship",
+      "season": 2,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-21",
+      "number": 21,
+      "category": "ai-philosophy",
+      "title": "What Is AI Forming Us Into?",
+      "theme": "Habits",
+      "season": 2,
+      "status": "Planned"
+    },
+    {
+      "id": "AP-22",
+      "number": 22,
+      "category": "ai-philosophy",
+      "title": "Artificial Intelligence and the Image of God",
+      "theme": "Theological anthropology",
+      "season": 2,
+      "status": "Planned"
     }
   ],
   "skills": [],
@@ -293,129 +474,222 @@
     {
       "slug": "what-is-an-llm",
       "title": "What Is an LLM?",
-      "path": "basics/what-is-an-llm.md",
+      "path": "basics/01-what-is-an-llm.md",
       "stage": 1,
       "track": "concepts",
       "question": "Why does a language model sound so sure?",
-      "category": "basics"
-    },
-    {
-      "slug": "what-is-a-token",
-      "title": "What Is a Token?",
-      "path": "basics/what-is-a-token.md",
-      "stage": 1,
-      "track": "concepts",
-      "question": "Why count tokens when we already have words?",
-      "category": "basics"
-    },
-    {
-      "slug": "what-is-a-context-window",
-      "title": "What Is a Context Window?",
-      "path": "basics/what-is-a-context-window.md",
-      "stage": 1,
-      "track": "concepts",
-      "question": "Why did it forget the beginning of our conversation?",
-      "category": "basics"
-    },
-    {
-      "slug": "what-is-a-cli",
-      "title": "What Is a CLI?",
-      "path": "basics/what-is-a-cli.md",
-      "stage": 1,
-      "track": "concepts",
-      "question": "What’s a CLI, and do I need one?",
-      "category": "basics"
-    },
-    {
-      "slug": "what-is-an-api",
-      "title": "What Is an API?",
-      "path": "basics/what-is-an-api.md",
-      "stage": 1,
-      "track": "concepts",
-      "question": "How does an assistant read a calendar through an API?",
-      "category": "basics"
-    },
-    {
-      "slug": "what-is-mcp",
-      "title": "What Is MCP?",
-      "path": "basics/what-is-mcp.md",
-      "stage": 1,
-      "track": "concepts",
-      "question": "What does an MCP connection let AI do?",
-      "category": "basics"
+      "category": "basics",
+      "number": 1,
+      "id": "TB-01",
+      "legacy_paths": [
+        "basics/what-is-an-llm.md"
+      ]
     },
     {
       "slug": "what-is-an-agent-loop",
       "title": "What Is an Agent Loop?",
-      "path": "basics/what-is-an-agent-loop.md",
+      "path": "basics/02-what-is-an-agent-loop.md",
       "stage": 2,
       "track": "concepts",
       "question": "How does an agent decide what to do next?",
-      "category": "basics"
+      "category": "basics",
+      "number": 2,
+      "id": "TB-02",
+      "legacy_paths": [
+        "basics/what-is-an-agent-loop.md"
+      ]
     },
     {
-      "slug": "what-is-rag",
-      "title": "What Is RAG?",
-      "path": "basics/what-is-rag.md",
-      "stage": 4,
-      "track": "concepts",
-      "question": "How can AI answer from my notes with RAG?",
-      "category": "basics"
-    },
-    {
-      "slug": "what-is-github",
-      "title": "What Is GitHub?",
-      "path": "basics/what-is-github.md",
+      "slug": "what-is-a-context-window",
+      "title": "What Is a Context Window?",
+      "path": "basics/03-what-is-a-context-window.md",
       "stage": 1,
-      "track": "tools",
-      "question": "How do I see what changed on GitHub?",
-      "category": "basics"
-    },
-    {
-      "slug": "what-is-obsidian",
-      "title": "What Is Obsidian?",
-      "path": "basics/what-is-obsidian.md",
-      "stage": 4,
-      "track": "tools",
-      "question": "What makes an Obsidian vault useful?",
-      "category": "basics"
-    },
-    {
-      "slug": "what-is-an-embedding",
-      "title": "What Is an Embedding?",
-      "path": "basics/what-is-an-embedding.md",
-      "stage": 4,
       "track": "concepts",
-      "question": "Can an embedding help find an idea I worded differently?",
-      "category": "basics"
+      "question": "Why did it forget the beginning of our conversation?",
+      "category": "basics",
+      "number": 3,
+      "id": "TB-03",
+      "legacy_paths": [
+        "basics/what-is-a-context-window.md"
+      ]
     },
     {
-      "slug": "what-is-ai-infrastructure",
-      "title": "What Is AI Infrastructure?",
-      "path": "basics/what-is-ai-infrastructure.md",
-      "stage": 4,
+      "slug": "what-is-a-token",
+      "title": "What Is a Token?",
+      "path": "basics/04-what-is-a-token.md",
+      "stage": 1,
       "track": "concepts",
-      "question": "Where does the work happen when I use AI?",
-      "category": "basics"
+      "question": "Why count tokens when we already have words?",
+      "category": "basics",
+      "number": 4,
+      "id": "TB-04",
+      "legacy_paths": [
+        "basics/what-is-a-token.md"
+      ]
     },
     {
       "slug": "what-is-inference",
       "title": "What Is Inference?",
-      "path": "basics/what-is-inference.md",
+      "path": "basics/05-what-is-inference.md",
       "stage": 4,
       "track": "concepts",
       "question": "What does inference mean while I wait for an answer?",
-      "category": "basics"
+      "category": "basics",
+      "number": 5,
+      "id": "TB-05",
+      "legacy_paths": [
+        "basics/what-is-inference.md"
+      ]
+    },
+    {
+      "slug": "what-is-rag",
+      "title": "What Is RAG?",
+      "path": "basics/06-what-is-rag.md",
+      "stage": 4,
+      "track": "concepts",
+      "question": "How can AI answer from my notes with RAG?",
+      "category": "basics",
+      "number": 6,
+      "id": "TB-06",
+      "legacy_paths": [
+        "basics/what-is-rag.md"
+      ]
+    },
+    {
+      "slug": "what-is-an-embedding",
+      "title": "What Is an Embedding?",
+      "path": "basics/07-what-is-an-embedding.md",
+      "stage": 4,
+      "track": "concepts",
+      "question": "Can an embedding help find an idea I worded differently?",
+      "category": "basics",
+      "number": 7,
+      "id": "TB-07",
+      "legacy_paths": [
+        "basics/what-is-an-embedding.md"
+      ]
+    },
+    {
+      "slug": "what-is-obsidian",
+      "title": "What Is Obsidian?",
+      "path": "basics/08-what-is-obsidian.md",
+      "stage": 4,
+      "track": "tools",
+      "question": "What makes an Obsidian vault useful?",
+      "category": "basics",
+      "number": 8,
+      "id": "TB-08",
+      "legacy_paths": [
+        "basics/what-is-obsidian.md"
+      ]
+    },
+    {
+      "slug": "what-is-github",
+      "title": "What Is GitHub?",
+      "path": "basics/09-what-is-github.md",
+      "stage": 1,
+      "track": "tools",
+      "question": "How do I see what changed on GitHub?",
+      "category": "basics",
+      "number": 9,
+      "id": "TB-09",
+      "legacy_paths": [
+        "basics/what-is-github.md"
+      ]
+    },
+    {
+      "slug": "what-is-an-api",
+      "title": "What Is an API?",
+      "path": "basics/10-what-is-an-api.md",
+      "stage": 1,
+      "track": "concepts",
+      "question": "How does an assistant read a calendar through an API?",
+      "category": "basics",
+      "number": 10,
+      "id": "TB-10",
+      "legacy_paths": [
+        "basics/what-is-an-api.md"
+      ]
+    },
+    {
+      "slug": "what-is-mcp",
+      "title": "What Is MCP?",
+      "path": "basics/11-what-is-mcp.md",
+      "stage": 1,
+      "track": "concepts",
+      "question": "What does an MCP connection let AI do?",
+      "category": "basics",
+      "number": 11,
+      "id": "TB-11",
+      "legacy_paths": [
+        "basics/what-is-mcp.md"
+      ]
+    },
+    {
+      "slug": "what-is-a-cli",
+      "title": "What Is a CLI?",
+      "path": "basics/12-what-is-a-cli.md",
+      "stage": 1,
+      "track": "concepts",
+      "question": "What’s a CLI, and do I need one?",
+      "category": "basics",
+      "number": 12,
+      "id": "TB-12",
+      "legacy_paths": [
+        "basics/what-is-a-cli.md"
+      ]
     },
     {
       "slug": "what-is-an-ide",
       "title": "What Is an IDE?",
-      "path": "basics/what-is-an-ide.md",
+      "path": "basics/13-what-is-an-ide.md",
       "stage": 3,
       "track": "tools",
       "question": "What’s an IDE, and who needs one?",
-      "category": "basics"
+      "category": "basics",
+      "number": 13,
+      "id": "TB-13",
+      "legacy_paths": [
+        "basics/what-is-an-ide.md"
+      ]
+    },
+    {
+      "slug": "what-is-ai-infrastructure",
+      "title": "What Is AI Infrastructure?",
+      "path": "basics/14-what-is-ai-infrastructure.md",
+      "stage": 4,
+      "track": "concepts",
+      "question": "Where does the work happen when I use AI?",
+      "category": "basics",
+      "number": 14,
+      "id": "TB-14",
+      "legacy_paths": [
+        "basics/what-is-ai-infrastructure.md"
+      ]
     }
   ],
-  "planned_basics": []
+  "planned_basics": [],
+  "backlog": [
+    {
+      "title": "Separating Memory from Management",
+      "category": "pro-tips",
+      "legacy_number": 3
+    },
+    {
+      "title": "One Room per Project",
+      "category": "pro-tips",
+      "legacy_number": 4
+    },
+    {
+      "title": "Guardrails That Keep You in Charge",
+      "category": "ai-philosophy",
+      "legacy_number": 5
+    },
+    {
+      "title": "What Breaks",
+      "category": "ai-philosophy",
+      "legacy_number": 6
+    }
+  ],
+  "roadmap": "EDITORIAL-ROADMAP.md"
 }

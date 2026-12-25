@@ -8,22 +8,24 @@ I might like to spend it studying the Bible.
 
 That’s the sort of question I want to explore here. The more I use AI, the more interested I become in the habits I’m developing, the decisions I’m handing over and the things I’d like to keep doing myself.
 
-### [Extending Human Agency](013-extending-human-agency.md)
+### [01 · Getting to Know My Personal AI Assistant](01-getting-to-know-my-personal-ai-assistant.md)
 
-AI can work on several projects at once. What happens to my attention when they all need a decision?
+What can I ask an assistant to do once it knows something about me?
 
-### [What If We Skip Part of the Plan?](010-what-if-we-skip-part-of-the-plan.md)
-
-When does a choice I made once become a preference AI should remember?
-
-### [Whose AI Assistant Are We Setting Up?](007-whose-ai-assistant-are-we-setting-up.md)
-
-How much can I do for a beginner before I take away their opportunity to learn?
-
-### [How Much Do I Want AI to Remember?](002-how-much-do-i-want-ai-to-remember.md)
+### [02 · How Much Do I Want AI to Remember?](02-how-much-do-i-want-ai-to-remember.md)
 
 Who gets to write the introduction when AI describes me?
 
-### [Getting to Know My Personal AI Assistant](001-getting-to-know-my-personal-ai-assistant.md)
+### [03 · Whose AI Assistant Are We Setting Up?](03-whose-ai-assistant-are-we-setting-up.md)
 
-What can I ask an assistant to do once it knows something about me?
+How much can I do for a beginner before I take away their opportunity to learn?
+
+### [04 · What If We Skip Part of the Plan?](04-what-if-we-skip-part-of-the-plan.md)
+
+When does a choice I made once become a preference AI should remember?
+
+### [05 · Extending Human Agency](05-extending-human-agency.md)
+
+AI can work on several projects at once. What happens to my attention when they all need a decision?
+
+[What’s next in AI Philosophy?](../EDITORIAL-ROADMAP.md)

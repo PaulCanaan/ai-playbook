@@ -26,7 +26,7 @@ Personal experience is welcome in all three categories.
   share a hot take or pursue a question. Start from his actual position.
   Distinguish what happened from what he thinks it means. Preserve a sharp
   claim when supported. Never manufacture controversy or settle an open
-  question on his behalf. Article 013 belongs here even though it names Orca.
+  question on his behalf. AP-05 belongs here even though it names Orca.
 - **The Basics** (`basics/`) explains a general term or answers a question.
   Use an everyday example and link to a deeper resource when useful.
 - **Pro Tips** (`pro-tips/`) helps a reader accomplish something. Prefer a
@@ -83,9 +83,15 @@ reuse (set by Paul, 2026-10-30):
   source-language quotations when fidelity requires it.
 - **Privacy line:** write every article as if it were already public. Never
   include exact residence, family identities, or pastoral/people data.
-- **Article numbers are permanent.** Never renumber or reuse a number.
-  Keep numbers across both numbered categories. Reserve planned numbers.
-  The Basics uses stable slugs. Never write new articles in legacy folders.
+- **Use a separate sequence for each category.** AI Philosophy uses AP-01,
+  The Basics TB-01 and Pro Tips PT-01. Keep published IDs stable. Cross-category
+  references use the full ID. Use a numeric entry in front matter and number
+  in index.json. Display at least two digits in filenames and headings.
+  Preserve the unnumbered title field. Legacy numbers are historical only.
+- **Check EDITORIAL-ROADMAP.md and index.json before assigning an ID.**
+  Planned IDs are reserved. On publication move the record to articles or
+  basics, update the roadmap and category indexes, and link the live text.
+  Backlog ideas receive IDs only when scheduled.
 - **Front matter is required** in every article (see
   templates/article-template.md). Keep it accurate when an article changes.
 - **Link, don't re-explain.** When an article needs a concept that has
@@ -94,10 +100,10 @@ reuse (set by Paul, 2026-10-30):
 - **index.json is canonical.** Any commit that adds, moves, renames, or
   changes an article, category, or skill updates index.json in the same commit.
   Keep the root and category README links in sync with the catalog.
-  Schema v2 uses categories. All records have a category matching their
-  folder. Numbered articles have a summary and Pro Tips have a tool or
-  task label. Preserve legacy_path on moved articles. Old pages are short
-  links for bookmarks and must never be counted as articles.
+  Schema v3 stores id, category, number and path for every published piece.
+  Philosophy and Pro Tips have a summary. Pro Tips also have a tool or task
+  label. Preserve legacy_paths and legacy_number when present. Old paths
+  are bookmark links, excluded from article counts.
 - **STATE.md is updated at the end of every working session**, in the same
   commit as the work it describes when practical.
 - **One article (or one fix) per commit.** Commit messages say what changed
@@ -136,13 +142,14 @@ reuse (set by Paul, 2026-10-30):
 
 | Thing | Place |
 | --- | --- |
-| AI Philosophy | `ai-philosophy/NNN-slug.md` |
-| Pro Tips | `pro-tips/NNN-slug.md` |
-| Old bookmarks | `articles/series-*/` (links only) |
+| AI Philosophy | `ai-philosophy/NN-slug.md` |
+| Pro Tips | `pro-tips/NN-slug.md` |
+| Roadmap | `EDITORIAL-ROADMAP.md` |
+| Old bookmarks | Paths listed in `legacy_paths` (links only) |
 | Skills | `skills/<skill-name>/` (SKILL.md + README.md) |
 | Templates | `templates/` |
 | Principles | `patterns.md` |
-| The Basics | `basics/` (slug-named; templates/basics-template.md) |
+| The Basics | `basics/NN-slug.md` |
 | Resource library | `resources/` |
 | Learning path | `learning-path.md` |
 | Terms | `glossary.md` |
