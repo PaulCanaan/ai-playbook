@@ -8,7 +8,7 @@ Look up a question whenever it comes up. Each article starts with a short answer
 - [How does an agent decide what to do next?](what-is-an-agent-loop.md)
 - [Why did it forget the beginning of our conversation?](what-is-a-context-window.md)
 - [Why count tokens when we already have words?](what-is-a-token.md)
-- [What Is Inference?](what-is-inference.md)
+- [What does inference mean while I wait for an answer?](what-is-inference.md)
 
 ## How can it find my notes?
 

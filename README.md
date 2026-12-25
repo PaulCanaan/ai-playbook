@@ -33,7 +33,7 @@ If you come across an unfamiliar word, there’s a [glossary](glossary.md) and a
 - [What makes an Obsidian vault useful?](basics/what-is-obsidian.md)
 - [Can an embedding help find an idea I worded differently?](basics/what-is-an-embedding.md)
 - [Where does the work happen when I use AI?](basics/what-is-ai-infrastructure.md)
-- [What Is Inference?](basics/what-is-inference.md)
+- [What does inference mean while I wait for an answer?](basics/what-is-inference.md)
 - [What Is an IDE?](basics/what-is-an-ide.md)
 
 </details>

@@ -357,7 +357,8 @@
       "title": "What Is Inference?",
       "path": "basics/what-is-inference.md",
       "stage": 4,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "What does inference mean while I wait for an answer?"
     },
     {
       "slug": "what-is-an-ide",
