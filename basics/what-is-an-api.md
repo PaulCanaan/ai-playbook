@@ -1,6 +1,7 @@
 ---
 title: "What Is an API?"
 type: basics
+category: basics
 stage: 1
 date: 2026-10-30
 status: Living
@@ -19,6 +20,6 @@ Two useful questions to ask are *What information came from the calendar?* and *
 
 Reading events and changing them are separate actions. An assistant might have permission for only one.
 
-[When does your week start?](../articles/series-2-your-agent-your-project-manager/009-the-overview-that-maintains-itself.md)
+[When does your week start?](../pro-tips/009-when-does-your-week-start.md)
 
 [More questions](README.md) · [AI Playbook](../README.md)

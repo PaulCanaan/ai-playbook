@@ -9,13 +9,16 @@ practical.*
 - Repository created by Paul on 2026-10-30 and seeded the same day with the
   v3 structure he approved: frame (AGENTS.md, README.md, index.json,
   templates), Article 001, glossary, patterns, and the skills shelf.
-- **Essays:** 001, 002 and 007 in Series 1, 008–012 in Series 2 and 013 in Series 4.
-  Articles 003–006 are outlines. Series 3 remains open for future stories.
-  See [the archive](README.md) for current titles. Older log entries retain
-  the titles used at publication.
+- **AI Philosophy** is the primary category. Articles 001, 002, 007, 010
+  and 013 explore agency, memory, learning and preference.
+- **Pro Tips** includes 008, 009, 011 and 012. The last two cover Muse
+  Spaces and ChatGPT Dot respectively.
+- **Catalog v2** uses three categories. The old numbered series folders
+  hold links for existing bookmarks. Read the current article at its path
+  in index.json. Keep planned IDs 003–006 reserved. Next free ID is 014.
 - **Skills:** none published. skills/README.md explains the shelf and the
   publishing rule.
-- **Basics:** the concept layer is live — basics/ holds fourteen articles
+- **The Basics:** the concept layer is live — basics/ holds fourteen articles
   in two tracks (concepts: LLM, token, context window, CLI, API, MCP,
   agent loop, RAG, embedding, AI infrastructure, inference; tools: GitHub, Obsidian, IDE)
   plus an index; the glossary and learning path link to them. The planned
@@ -29,19 +32,20 @@ practical.*
 
 ## Next candidates
 
-- The planned basics queue is empty. The 009–011 Series 2 set queued 2026-11-24 has now shipped, so the
-  weekly queue holds no journey article with source material on record. The weekly working session
-  for this repository is live (Tuesdays, approved by Paul on 2026-10-30);
-  its runs have shipped What is an embedding?, What is AI infrastructure?,
-  What is inference?, What is an IDE?, and Article 008.
-- Articles 003–006 in outline (see the design record in index.json's
-  planned list).
+- Prioritize Paul's AI Philosophy essays. Distinguish his own claims from
+  suggested interpretations. For Pro Tips, look for a specific task Paul
+  has tried in a named tool. The four outlines in index.json are optional.
 - The 2026-11-21 skills batch (twenty-one compact stories, one per skill
   the owner and agent built together) is queued in the story log, but it
   has no series, article numbers, or order on record yet — shipping it
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — Replaced the four series with AI Philosophy, The Basics
+  and Pro Tips. Moved the nine numbered pieces, preserved their former
+  paths as links, and updated the reader indexes, metadata and templates.
+  Earlier log entries refer to the layout at the time.
 
 - **2026-12-25** — Article 013, Extending Human Agency, opens Learning by
   Building. Paul’s experience reviewing parallel work in Orca revisits

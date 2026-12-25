@@ -1,6 +1,7 @@
 ---
 title: "What Is X?"
 type: basics
+category: basics
 stage: 1
 date: YYYY-MM-DD
 status: Living

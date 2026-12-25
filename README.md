@@ -1,26 +1,32 @@
 # AI Playbook
 
-I asked AI to help me with a church directory. One of the links took you to exactly the right group. The group had paused, but the page still invited you to join.
+[AI Philosophy](ai-philosophy/README.md) · [The Basics](basics/README.md) · [Pro Tips](pro-tips/README.md)
 
-If you were looking for a group to join, would you say the link worked?
+I’m Paul. I’m a Bible student, gardener, writer and entrepreneur. Somewhere between working on a Bible study, running a business and keeping up with my own homework, I started asking AI for help.
 
-I’m Paul. I’m a Bible student, gardener, writer and entrepreneur. Somewhere between working on a Bible study, running a business and keeping up with my own homework, I started asking AI for help. Now I’m curious about what happens to **us** as we get used to asking.
+I’m curious about what happens to **us** as we get used to asking.
 
-This is where I write about those questions, share some of my experiments and pass along a few tips you can try for yourself.
+## [AI Philosophy](ai-philosophy/README.md)
 
-## Where would you like to start?
+This is where I spend most of my time in the Playbook. I’ll share a few hot takes here. I’d be curious to hear where your experience leads you to a different conclusion.
 
-- **What happens to my attention when AI saves me time?** [Extending Human Agency](articles/series-4-learning-by-building/013-extending-human-agency.md).
-- **What am I willing to delegate?** [The rest of the directory story](articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md) and [what happened when I helped someone else get started](articles/series-1-the-personal-agent/007-onboarding-someone-else.md).
-- **Can AI learn how I like to do things?** [An evening out](articles/series-2-your-agent-your-project-manager/010-planning-events-learning-preferences.md), [three changes to my weekly calendar](articles/series-2-your-agent-your-project-manager/009-the-overview-that-maintains-itself.md) and [what I let my assistant remember](articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md).
-- **How do I know it actually helped?** [An empty app](articles/series-2-your-agent-your-project-manager/011-how-we-build-an-app-on-muse-spaces.md), [a dashboard I couldn’t use](articles/series-2-your-agent-your-project-manager/008-from-records-to-workboards.md) and [my first experiments with a personal agent](articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md).
+> I can have several AI agents working on different things at the same time. So far I’ve only managed to be one Paul.
 
-Have ten minutes? [Try planning an evening](learning-path.md) with whatever assistant you already use. Or browse [six things I keep coming back to](patterns.md).
+**[Extending Human Agency](ai-philosophy/013-extending-human-agency.md)**
 
-If you come across an unfamiliar word, there’s a [glossary](glossary.md) and a collection of [short explanations](basics/README.md). The [technical reading list](resources/README.md) is optional.
+What I noticed about the cost of attention while working with Orca.
+
+- [What If We Skip Part of the Plan?](ai-philosophy/010-what-if-we-skip-part-of-the-plan.md)
+- [Whose AI Assistant Are We Setting Up?](ai-philosophy/007-whose-ai-assistant-are-we-setting-up.md)
+- [How Much Do I Want AI to Remember?](ai-philosophy/002-how-much-do-i-want-ai-to-remember.md)
+- [Getting to Know My Personal AI Assistant](ai-philosophy/001-getting-to-know-my-personal-ai-assistant.md)
+
+## [The Basics](basics/README.md)
+
+What’s an [agent loop](basics/what-is-an-agent-loop.md)? Why does an assistant [forget the beginning of a conversation](basics/what-is-a-context-window.md)? Look up a word when you need it.
 
 <details>
-<summary>Look up a concept or tool</summary>
+<summary>Browse all 14 questions</summary>
 
 - [Why does a language model sound so sure?](basics/what-is-an-llm.md)
 - [Why count tokens when we already have words?](basics/what-is-a-token.md)
@@ -39,36 +45,15 @@ If you come across an unfamiliar word, there’s a [glossary](glossary.md) and a
 
 </details>
 
-## All articles
+## [Pro Tips](pro-tips/README.md)
 
-### The Personal Agent
+Here are a few things I’ve tried with AI that you can try too.
 
-What I want an assistant to know about me, and who gets to decide.
+- **ChatGPT Dot** · [What Am I Delegating When I Delegate to AI?](pro-tips/012-delegating-to-ai.md)
+- **Muse Spaces** · [The App Was Empty](pro-tips/011-the-app-was-empty.md)
+- **Calendar assistants** · [When Does Your Week Start?](pro-tips/009-when-does-your-week-start.md)
+- **Dashboards** · [What Am I Supposed to Do with This Dashboard?](pro-tips/008-dashboard.md)
 
-- 001 · [Getting to Know My Personal AI Assistant](articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md)
-- 002 · [How Much Do I Want AI to Remember?](articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md)
-- 003 · Separating Memory from Management *(planned)*
-- 004 · One Room per Project *(planned)*
-- 005 · Guardrails That Keep You in Charge *(planned)*
-- 006 · What Breaks *(planned)*
-- 007 · [Whose AI Assistant Are We Setting Up?](articles/series-1-the-personal-agent/007-onboarding-someone-else.md)
+---
 
-### Your Agent, Your Project Manager
-
-What happened when I started asking AI to help me plan my week, host people and follow through on my work.
-
-- 008 · [What Am I Supposed to Do with This Dashboard?](articles/series-2-your-agent-your-project-manager/008-from-records-to-workboards.md)
-- 009 · [When Does Your Week Start?](articles/series-2-your-agent-your-project-manager/009-the-overview-that-maintains-itself.md)
-- 010 · [What If We Skip Part of the Plan?](articles/series-2-your-agent-your-project-manager/010-planning-events-learning-preferences.md)
-- 011 · [The App Was Empty](articles/series-2-your-agent-your-project-manager/011-how-we-build-an-app-on-muse-spaces.md)
-- 012 · [What Am I Delegating When I Delegate to AI?](articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md)
-
-### AI for Ministry Operations
-
-How might AI help us pay closer attention to the people we serve? Essays to come.
-
-### Learning by Building
-
-What I’m learning about creativity, attention and human agency as I build things with AI.
-
-- 013 · [Extending Human Agency](articles/series-4-learning-by-building/013-extending-human-agency.md)
+[Glossary](glossary.md) · [Try a dinner experiment](learning-path.md) · [Six things I keep coming back to](patterns.md) · [Further reading](resources/README.md)

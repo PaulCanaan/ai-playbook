@@ -1,6 +1,7 @@
 ---
 title: "What Is Inference?"
 type: basics
+category: basics
 stage: 4
 date: 2026-11-10
 status: Living

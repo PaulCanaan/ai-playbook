@@ -1,6 +1,7 @@
 ---
 title: "What Is GitHub?"
 type: basics
+category: basics
 track: tools
 stage: 1
 date: 2026-10-30

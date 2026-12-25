@@ -10,7 +10,7 @@ turned into a tool.
 
 ## What will live here
 
-Skills that grew out of the journey in [articles/](../articles/) — each in
+Skills that grew out of experiments in [Pro Tips](../pro-tips/README.md) — each in
 its own folder:
 
 ```text
@@ -24,4 +24,4 @@ skills/
 
 A skill is published here only after it has worked in a real project — mark it experimental until it has worked in a second setting.
 
-*No skills are published yet. The first ones will grow out of Series 1–4.*
+*No skills are published yet.*

@@ -1,6 +1,7 @@
 ---
 title: "What Is Obsidian?"
 type: basics
+category: basics
 track: tools
 stage: 4
 date: 2026-10-30
