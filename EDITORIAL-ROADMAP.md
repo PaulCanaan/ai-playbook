@@ -78,7 +78,15 @@ Follow one hard-earned tip from an experiment into somebody else’s hands. Star
 
 ## More hot takes from Paul · Working titles
 
-Consider these before the suggested essays. They have no assigned slots yet. Keep all three separate from AP-06.
+Consider these before the suggested essays. They have no assigned slots yet. The first two grew out of [AP-07](ai-philosophy/07-ai-helps-us-go-faster-we-can-actually-go-slower.md).
+
+**AI Is an Amplifier of the Human Heart**
+
+Paul was already prone to overwork. What happened to that ambition once he could act on more of his ideas? Explore how the same tool can magnify both a gift and a temptation. Where AP-11 asks what habits a tool creates over time, this essay asks what was already there.
+
+**AI Can Feed You, but It Cannot Digest for You**
+
+What happens between encountering an idea and being able to use it? Choose one idea that took several readings, a conversation or a failed experiment to understand. Follow the time it took to make it your own. Save the question of what counts as reading a book for *Borrowed Knowledge Is Not True Knowledge*.
 
 **Will AI Widen the Agency Gap?**
 
@@ -151,6 +159,12 @@ Take one passage through two approaches. Record your observations before consult
 ### AP-27 · Artificial Intelligence and the Image of God
 
 Begin with Genesis 1:26–28. What does the text ask human beings to do? Explore embodiment, relationship and vocation before deciding how much weight a definition of humanity can place on intellectual performance.
+
+## Pro Tips · Next experiment
+
+### PT-05 · Match the Model to the Mission
+
+Try Paul’s rule of thumb from [AP-07](ai-philosophy/07-ai-helps-us-go-faster-we-can-actually-go-slower.md). Use a frontier model for an ambitious project and try a more affordable model for repetitive everyday work. Compare the same sample task on both. Include retries and time spent correcting mistakes in the cost. Where does the cheaper option work just as well, and where would you gladly pay more?
 
 ## Questions to take into a draft
 

@@ -32,8 +32,9 @@ practical.*
 - [Editorial roadmap](EDITORIAL-ROADMAP.md) reserves AP-08 through AP-27.
   Next is AP-08 on HR skills. Paul’s eight
   takes come first in his order (AP-06–13). Editorial suggestions begin
-  with AP-14, Whose Writing Is It Anyway? TB-15 and PT-05 remain open.
-  Three additional ideas from Paul on agency, reading and writing are in
+  with AP-14, Whose Writing Is It Anyway? TB-15 remains open.
+  PT-05 is reserved for Match the Model to the Mission.
+  Five ideas from Paul on ambition, learning, agency, reading and writing are in
   the backlog alongside four earlier outlines. Revisit these before AP-14.
 - The 2026-11-21 skills batch (twenty-one compact stories, one per skill
   the owner and agent built together) is queued in the story log, but it
@@ -41,6 +42,9 @@ practical.*
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — Added two Philosophy ideas from AP-07 to the backlog
+  and reserved PT-05 for choosing a model to fit the work.
 
 - **2026-12-25** — Published AP-07 from Paul’s reflections on AI anxiety,
   calling, learning and Sabbath. Featured it on the homepage.

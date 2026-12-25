@@ -476,6 +476,15 @@
       "season": 3,
       "status": "Planned",
       "origin": "editorial-suggestion"
+    },
+    {
+      "category": "pro-tips",
+      "id": "PT-05",
+      "number": 5,
+      "title": "Match the Model to the Mission",
+      "status": "Planned",
+      "origin": "paul",
+      "theme": "Model selection"
     }
   ],
   "skills": [],
@@ -752,6 +761,18 @@
   ],
   "planned_basics": [],
   "backlog": [
+    {
+      "title": "AI Is an Amplifier of the Human Heart",
+      "category": "ai-philosophy",
+      "origin": "paul",
+      "source": "AP-07"
+    },
+    {
+      "title": "AI Can Feed You, but It Cannot Digest for You",
+      "category": "ai-philosophy",
+      "origin": "paul",
+      "source": "AP-07"
+    },
     {
       "category": "ai-philosophy",
       "title": "Will AI Widen the Agency Gap?",
