@@ -365,7 +365,8 @@
       "title": "What Is an IDE?",
       "path": "basics/what-is-an-ide.md",
       "stage": 3,
-      "track": "tools"
+      "track": "tools",
+      "question": "What’s an IDE, and who needs one?"
     }
   ],
   "planned_basics": []

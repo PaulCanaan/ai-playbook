@@ -25,7 +25,7 @@ Look up a question whenever it comes up. Each article starts with a short answer
 ## What do developers use?
 
 - [What’s a CLI, and do I need one?](what-is-a-cli.md)
-- [What Is an IDE?](what-is-an-ide.md)
+- [What’s an IDE, and who needs one?](what-is-an-ide.md)
 - [Where does the work happen when I use AI?](what-is-ai-infrastructure.md)
 
 [Back to the Playbook](../README.md) · [Glossary](../glossary.md)
