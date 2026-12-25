@@ -1,31 +1,31 @@
 {
   "name": "ai-playbook",
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "series": [
     {
       "number": 1,
       "title": "The Personal Agent",
       "folder": "articles/series-1-the-personal-agent",
-      "description": "Onboarding a personal AI agent and building the system around it: memory, project tracking, rooms, and guardrails."
+      "description": "What I want an assistant to know about me, and who gets to decide."
     },
     {
       "number": 2,
       "title": "Your Agent, Your Project Manager",
       "folder": "articles/series-2-your-agent-your-project-manager",
-      "description": "The orchestrator discipline: routing work, project rooms, tracked goals, weekly reviews, gates, and agent handoffs."
+      "description": "What happened when I started asking AI to help me plan my week, host people and follow through on my work."
     },
     {
       "number": 3,
       "title": "AI for Ministry Operations",
       "folder": "articles/series-3-ai-for-ministry-operations",
-      "description": "Building operations systems for churches, including Obsidian as a ministry knowledge base — written for other churches to copy."
+      "description": "How might AI help us pay closer attention to the people we serve? Essays to come."
     },
     {
       "number": 4,
       "title": "Learning by Building",
       "folder": "articles/series-4-learning-by-building",
-      "description": "Setting up environments and learning by practicing: building real websites and applications."
+      "description": "What I’m learning about creativity by making things with AI. Essays to come."
     }
   ],
   "articles": [

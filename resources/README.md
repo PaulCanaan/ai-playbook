@@ -1,4 +1,6 @@
-# Resources — the library
+# Optional reading for builders
+
+If you want to study how AI systems work or build one yourself, start here. For a first experiment with an assistant, try [planning dinner](../learning-path.md).
 
 The playbook's knowledge base: external repositories, books, and courses
 that serve the same purpose — helping people use AI for their own projects.

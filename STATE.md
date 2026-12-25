@@ -22,7 +22,7 @@ practical.*
   Events, Learning Preferences), published 2026-11-24, Article
   011 (How We Build an App on Muse Spaces), published 2026-11-24, and
   Article 012 (How to Use a Dot as Your Chief of Staff), added 2026-12-16.
-  The planned journey-article queue is empty again. Series 3 and 4 have no articles published
+  Four outlines remain, with no ready drafts. Series 3 and 4 have no articles published
   yet.
 - **Skills:** none published. skills/README.md explains the shelf and the
   publishing rule.
@@ -53,6 +53,10 @@ practical.*
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — Revised the editorial guidance and template before the
+  article pass. Added question-led navigation and a no-code dinner exercise.
+  Technical study is optional. Article numbers, dates and paths stay stable.
 
 - **2026-12-25** — [Editorial audit](EDITORIAL-AUDIT.md) of all 35 files at
   01fec63. Paul wants to prioritize AI philosophy, first-person experience
