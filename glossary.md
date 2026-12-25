@@ -1,12 +1,8 @@
 # Glossary
 
-Every term in this playbook, in plain words. Written for a smart friend who
-has never seen any of this. Terms are added the first time an article needs
-them — never in bulk, ahead of need.
+A few words that come up in the stories and optional reading.
 
-**AI agent** — An AI assistant that does work with you over time: reading
-files, using tools, and carrying context between tasks. More than a chatbot
-that answers one question and forgets it.
+**AI agent** — An assistant that can work through a task in steps, using the tools and information available to it. See [the agent loop](basics/what-is-an-agent-loop.md).
 
 **AI infrastructure** — The physical and rented machinery a model runs
 on: specialized chips, servers, data centers, networks, and the hosting
@@ -21,18 +17,14 @@ article: [What is an agent loop?](basics/what-is-an-agent-loop.md)
 **API** — A defined set of requests one program can make of another, and
 the answers it can expect back — the menu, not the kitchen. Full article:
 [What is an API?](basics/what-is-an-api.md)
-**Boundary** — A line the agent proposes before the person crosses it: it surfaces a conflict, names what would have to give, and asks — instead of clearing the calendar on its own.
+**Boundary** — A limit you set on what an assistant can do, such as asking before changing a commitment.
 
 
 **CLI** — A command line interface: controlling a computer by typing
 precise text commands instead of clicking. Full article:
 [What is a CLI?](basics/what-is-a-cli.md)
 
-**Coding agent** — An AI agent that works on your own computer
-through a command line: it reads and edits files, runs tools, and does
-the mechanical parts of a job while a person directs it and approves
-the steps that cannot be undone. Claude Code and Codex are the
-examples used in this playbook.
+**Coding agent** — An AI assistant that can work with code, such as editing files or running tests in an authorized workspace.
 
 **Commit** — One saved change to a repository, with a short note saying what
 changed and why. A repository's history is a chain of commits; any of them
@@ -52,9 +44,11 @@ can hold in view at one time while it answers; anything outside it might
 as well not exist for that answer. Full article:
 [What is a context window?](basics/what-is-a-context-window.md)
 
-**Dashboard** — A surface that gathers the numbers for one job — balances, budgets, totals — so the whole picture is visible at a glance. It becomes a workboard when you can act on it, not just read it.
-**Debrief** — A short review after an event: what worked, what flexed, what to change — written into the standing instructions the same day, while it is still fresh.
+**Dashboard** — A page that gathers information you want to see together, such as balances and upcoming payments.
+**Debrief** — A short conversation after an event about what worked, what changed and what you would do again.
 
+
+**Dot** — The personal assistant I used in [the directory story](articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md).
 
 **Durable context** — The facts about a person that stay true across
 months: who they are, how they work, what they value, what their standing
@@ -65,11 +59,7 @@ meaning, so that pieces with similar meanings get similar numbers and a
 computer can find things by meaning instead of by matching exact words.
 Full article: [What is an embedding?](basics/what-is-an-embedding.md)
 
-**GitHub** — A website that stores files — especially text and code — with a
-complete history of every change. It is the filing cabinet underneath this
-whole playbook: the files live there, owned by their author, and both humans
-and AI agents can work on them safely. Full article:
-[What is GitHub?](basics/what-is-github.md)
+**GitHub** — A place to share files, compare recorded versions and review proposed changes. [A short example](basics/what-is-github.md).
 
 **IDE** — An integrated development environment: a program that brings
 together a text editor, a file browser, a terminal, and tools for running
@@ -105,9 +95,7 @@ you own outright. Full article: [What is Obsidian?](basics/what-is-obsidian.md)
 **Operations loop** — The cycle an app lives in after it ships: use it, find the failure, write the rule, use it again. The app improves by being used, not by being finished.
 
 
-**Personal agent** — An AI agent set up for one person. It knows your work,
-your preferences, and your projects, and acts as your ongoing assistant
-rather than a stranger you re-brief every time.
+**Personal agent** — An AI agent you give ongoing responsibilities and context about your work. What it remembers depends on the setup.
 
 **Personal Context OS** — The author's name for his durable context layer:
 a private repository of curated Markdown files — identity, preferences,
@@ -139,12 +127,9 @@ not share context with the other rooms.
 **Silent failure** — A step that reports success while changing nothing: a sync that saved nothing, a call that ignored a field. Silent failures are the ones live use exists to catch.
 
 
-**Skill** — A reusable, step-by-step capability packaged as files: it
-teaches an AI agent how to do one job well, the same way every time.
-Articles in this playbook tell the story of a lesson; a skill is the lesson
-turned into a tool.
+**Skill** — Reusable instructions for a task, sometimes shared with examples or scripts. [Skills](skills/README.md).
 **Space** — A small web surface built for one job, fed by the records you already keep and rebuilt on a schedule, so it stays current without anyone opening it and editing it by hand.
-**Standing rule** — A rule written into the agent's instructions that applies every time, until it is changed. A standing rule is how a one-time lesson becomes permanent behavior.
+**Standing rule** — An instruction you want applied again when the same circumstances come up. Check the next result to see whether it worked.
 
 
 
@@ -152,4 +137,4 @@ turned into a tool.
 reads and writes one at a time; the unit context, cost, and speed are
 measured in. Full article: [What is a token?](basics/what-is-a-token.md)
 
-**Workboard** — A living surface that shows a project's current state and lets you change it in place: move a card, flip a status, mark a task done — right on the board, without opening another file.
+**Workboard** — A page where you can see and update work, for example by moving a task from planned to done.
