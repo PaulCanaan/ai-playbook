@@ -293,7 +293,8 @@
       "title": "What Is an API?",
       "path": "basics/what-is-an-api.md",
       "stage": 1,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "How does an assistant read a calendar through an API?"
     },
     {
       "slug": "what-is-mcp",

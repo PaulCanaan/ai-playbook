@@ -19,7 +19,7 @@ Look up a question whenever it comes up. Each article starts with a short answer
 ## How do I read this project or connect an app?
 
 - [What Is GitHub?](what-is-github.md)
-- [What Is an API?](what-is-an-api.md)
+- [How does an assistant read a calendar through an API?](what-is-an-api.md)
 - [What Is MCP?](what-is-mcp.md)
 
 ## What do developers use?

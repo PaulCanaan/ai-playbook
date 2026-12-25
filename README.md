@@ -25,7 +25,7 @@ If you come across an unfamiliar word, there’s a [glossary](glossary.md) and a
 - [Why count tokens when we already have words?](basics/what-is-a-token.md)
 - [Why did it forget the beginning of our conversation?](basics/what-is-a-context-window.md)
 - [What’s a CLI, and do I need one?](basics/what-is-a-cli.md)
-- [What Is an API?](basics/what-is-an-api.md)
+- [How does an assistant read a calendar through an API?](basics/what-is-an-api.md)
 - [What Is MCP?](basics/what-is-mcp.md)
 - [What Is an Agent Loop?](basics/what-is-an-agent-loop.md)
 - [What Is RAG?](basics/what-is-rag.md)
