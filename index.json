@@ -274,6 +274,28 @@
         "pro-tips/012-delegating-to-ai.md",
         "articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md"
       ]
+    },
+    {
+      "id": "PT-06",
+      "number": 6,
+      "category": "pro-tips",
+      "title": "What Happens When Our Assistants Can Talk to Each Other?",
+      "status": "Living",
+      "origin": "paul",
+      "path": "pro-tips/06-muse-network.md",
+      "date": "2026-12-25",
+      "patterns": [
+        4,
+        6
+      ],
+      "terms": [
+        "muse-network",
+        "personal-agent",
+        "standing-rule"
+      ],
+      "summary": "Connect two assistants for one recurring job, agree on the scope first, and check the other side actually received it.",
+      "tool": "Muse Network",
+      "legacy_paths": []
     }
   ],
   "planned_articles": [

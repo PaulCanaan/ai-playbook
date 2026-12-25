@@ -20,4 +20,8 @@ Pick something you’re trying to do. Some of these tips come from specific tool
 
 **ChatGPT Dot** · Give your Dot a job, a way to check it and a place to stop.
 
+### [06 · What Happens When Our Assistants Can Talk to Each Other?](06-muse-network.md)
+
+**Muse Network** · Connect two assistants for one recurring job, agree on the scope first, and check the other side actually received it.
+
 [On the roadmap · PT-05 · Match the Model to the Mission](../EDITORIAL-ROADMAP.md)

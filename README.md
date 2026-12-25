@@ -55,6 +55,7 @@ Here are a few things I’ve tried with AI that you can try too.
 - [PT-02 · When Does Your Week Start?](pro-tips/02-when-does-your-week-start.md) · Calendar assistants
 - [PT-03 · The App Was Empty](pro-tips/03-the-app-was-empty.md) · Muse Spaces
 - [PT-04 · What Am I Delegating When I Delegate to AI?](pro-tips/04-delegating-to-ai.md) · ChatGPT Dot
+- [PT-06 · What Happens When Our Assistants Can Talk to Each Other?](pro-tips/06-muse-network.md) · Muse Network
 
 ---
 

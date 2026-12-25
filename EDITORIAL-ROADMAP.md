@@ -20,7 +20,7 @@ The first eight essays follow Paul’s hot takes in the order he shared them. Th
 | --- | --- | --- | --- |
 | [AI Philosophy](ai-philosophy/README.md) | AP-01–07 | AP-08 | Essays, personal experience and arguments worth challenging |
 | [The Basics](basics/README.md) | TB-01–14 | TB-15 | Explain a term when it helps someone follow a conversation |
-| [Pro Tips](pro-tips/README.md) | PT-01–04 | PT-05 | Try a task in a specific tool and show how to check the result |
+| [Pro Tips](pro-tips/README.md) | PT-01–04, PT-06 | PT-05 | Try a task in a specific tool and show how to check the result |
 
 Each category starts at 01. The prefix keeps references clear across categories. The sequence below sets a proposed reading and publication order. No dates are scheduled.
 
@@ -161,6 +161,11 @@ Take one passage through two approaches. Record your observations before consult
 Begin with Genesis 1:26–28. What does the text ask human beings to do? Explore embodiment, relationship and vocation before deciding how much weight a definition of humanity can place on intellectual performance.
 
 ## Pro Tips · Next experiment
+
+**Published · [PT-06 · What Happens When Our Assistants Can Talk to Each Other?](pro-tips/06-muse-network.md)**
+
+Connect two assistants for one recurring job, agree on the scope first, and check the other side actually received it.
+
 
 ### PT-05 · Match the Model to the Mission
 

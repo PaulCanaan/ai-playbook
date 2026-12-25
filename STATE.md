@@ -10,7 +10,8 @@ practical.*
   v3 structure he approved: frame (AGENTS.md, README.md, index.json,
   templates), Article 001, glossary, patterns, and the skills shelf.
 - **Catalog v3** assigns category-local IDs. AI Philosophy AP-01–07,
-  The Basics TB-01–14 and Pro Tips PT-01–04 are published.
+  The Basics TB-01–14 and Pro Tips PT-01–04 and PT-06 are published
+  (PT-05 remains reserved).
   Prior series numbers in the session log are historical. The catalog
   records the old paths, which point directly to the current articles.
 - **Skills:** none published. skills/README.md explains the shelf and the
@@ -42,6 +43,11 @@ practical.*
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — Published PT-06, What Happens When Our Assistants Can
+  Talk to Each Other?, from Paul's Muse Network experience with family
+  and a coworker, generalized with no personal details. PT-05 stays
+  reserved for Match the Model to the Mission.
 
 - **2026-12-25** — Added two Philosophy ideas from AP-07 to the backlog
   and reserved PT-05 for choosing a model to fit the work.
