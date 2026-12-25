@@ -10,6 +10,7 @@ This is where I write about those questions, share some of my experiments and pa
 
 ## Where would you like to start?
 
+- **What happens to my attention when AI saves me time?** [Extending Human Agency](articles/series-4-learning-by-building/013-extending-human-agency.md).
 - **What am I willing to delegate?** [The rest of the directory story](articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md) and [what happened when I helped someone else get started](articles/series-1-the-personal-agent/007-onboarding-someone-else.md).
 - **Can AI learn how I like to do things?** [An evening out](articles/series-2-your-agent-your-project-manager/010-planning-events-learning-preferences.md), [three changes to my weekly calendar](articles/series-2-your-agent-your-project-manager/009-the-overview-that-maintains-itself.md) and [what I let my assistant remember](articles/series-1-the-personal-agent/002-giving-the-agent-a-memory-it-can-keep.md).
 - **How do I know it actually helped?** [An empty app](articles/series-2-your-agent-your-project-manager/011-how-we-build-an-app-on-muse-spaces.md), [a dashboard I couldn’t use](articles/series-2-your-agent-your-project-manager/008-from-records-to-workboards.md) and [my first experiments with a personal agent](articles/series-1-the-personal-agent/001-onboarding-a-personal-agent.md).
@@ -68,4 +69,6 @@ How might AI help us pay closer attention to the people we serve? Essays to come
 
 ### Learning by Building
 
-What I’m learning about creativity by making things with AI. Essays to come.
+What I’m learning about creativity, attention and human agency as I build things with AI.
+
+- 013 · [Extending Human Agency](articles/series-4-learning-by-building/013-extending-human-agency.md)

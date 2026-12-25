@@ -9,8 +9,8 @@ practical.*
 - Repository created by Paul on 2026-10-30 and seeded the same day with the
   v3 structure he approved: frame (AGENTS.md, README.md, index.json,
   templates), Article 001, glossary, patterns, and the skills shelf.
-- **Essays:** 001, 002 and 007 in Series 1, plus 008–012 in Series 2.
-  Articles 003–006 are outlines. Series 3 and 4 are open for future stories.
+- **Essays:** 001, 002 and 007 in Series 1, 008–012 in Series 2 and 013 in Series 4.
+  Articles 003–006 are outlines. Series 3 remains open for future stories.
   See [the archive](README.md) for current titles. Older log entries retain
   the titles used at publication.
 - **Skills:** none published. skills/README.md explains the shelf and the
@@ -42,6 +42,11 @@ practical.*
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — Article 013, Extending Human Agency, opens Learning by
+  Building. Paul’s experience reviewing parallel work in Orca revisits
+  Article 001 from the reader’s side. The closing exercise is a proposal,
+  with no claim that it has been tested.
 
 - **2026-12-25** — Rewrote the eight published essays and fourteen Basics.
   Kept original dates, paths and numbering. The glossary and two reader
