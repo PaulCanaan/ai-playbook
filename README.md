@@ -28,7 +28,7 @@ If you come across an unfamiliar word, there’s a [glossary](glossary.md) and a
 - [How does an assistant read a calendar through an API?](basics/what-is-an-api.md)
 - [What does an MCP connection let AI do?](basics/what-is-mcp.md)
 - [How does an agent decide what to do next?](basics/what-is-an-agent-loop.md)
-- [What Is RAG?](basics/what-is-rag.md)
+- [How can AI answer from my notes with RAG?](basics/what-is-rag.md)
 - [What Is GitHub?](basics/what-is-github.md)
 - [What Is Obsidian?](basics/what-is-obsidian.md)
 - [What Is an Embedding?](basics/what-is-an-embedding.md)

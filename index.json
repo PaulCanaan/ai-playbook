@@ -317,7 +317,8 @@
       "title": "What Is RAG?",
       "path": "basics/what-is-rag.md",
       "stage": 4,
-      "track": "concepts"
+      "track": "concepts",
+      "question": "How can AI answer from my notes with RAG?"
     },
     {
       "slug": "what-is-github",
