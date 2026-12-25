@@ -38,7 +38,7 @@ What happened when I started asking AI to help me plan my week, host people and 
 
 - 008 · [From Records to Workboards](articles/series-2-your-agent-your-project-manager/008-from-records-to-workboards.md)
 - 009 · [The Overview That Maintains Itself](articles/series-2-your-agent-your-project-manager/009-the-overview-that-maintains-itself.md)
-- 010 · [Planning Events, Learning Preferences](articles/series-2-your-agent-your-project-manager/010-planning-events-learning-preferences.md)
+- 010 · [What If We Skip Part of the Plan?](articles/series-2-your-agent-your-project-manager/010-planning-events-learning-preferences.md)
 - 011 · [How We Build an App on Muse Spaces](articles/series-2-your-agent-your-project-manager/011-how-we-build-an-app-on-muse-spaces.md)
 - 012 · [How to Use a Dot as Your Chief of Staff](articles/series-2-your-agent-your-project-manager/012-how-to-use-a-dot-as-your-chief-of-staff.md)
 
