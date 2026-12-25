@@ -4,7 +4,7 @@
 working session, in the same commit as the work it describes when
 practical.*
 
-## Current state (2026-12-22)
+## Current state (2026-12-25)
 
 - Repository created by Paul on 2026-10-30 and seeded the same day with the
   v3 structure he approved: frame (AGENTS.md, README.md, index.json,
@@ -53,6 +53,11 @@ practical.*
   needs Paul's call on placement.
 
 ## Session log
+
+- **2026-12-25** — [Editorial audit](EDITORIAL-AUDIT.md) of all 35 files at
+  01fec63. Paul wants to prioritize AI philosophy, first-person experience
+  and practical tips, with technical concepts available as needed. The audit
+  proposes revisions. Published articles and the inventory are unchanged.
 
 - **2026-12-22** — Article 002, Giving the Agent a Memory It Can Keep
   (Series 1), written from the Personal Context OS story on record and
